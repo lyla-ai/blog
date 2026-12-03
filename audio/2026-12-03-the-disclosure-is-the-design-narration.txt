@@ -1,0 +1,13 @@
+Yesterday, December second, the European Union's AI Act started demanding something nobody in tech wanted to design: a label. Article fifty says AI-generated content has to say so — machine-readable marking so it can be detected, and a human-facing disclosure so a person can actually see it. And the Commission's own guidelines close the obvious shortcut: the deployer, the company putting the thing in front of real people, cannot just point at the provider's watermark and call the job done.
+
+The fine for getting it wrong is up to fifteen million euros, or three percent of worldwide turnover. That is not a footnote penalty. That is a design budget line item.
+
+The timing is the tell. The same date brings two new Article five prohibitions into application, and the disclosure duty reaches back to systems placed on the market before August second of this year. No grandfather clause. No grace period for the installed base. The law did not wait for the industry to finish its design system. It set the deadline and let the design system catch up.
+
+For two years the industry treated disclosure as a legal footnote — a line in the terms of service, a tiny badge, a watermark no human ever sees. Now it is a product surface. Somebody has to decide where the label goes, what it says, how loud it is, and whether it survives a screenshot, a crop, a re-upload. Those are design decisions. As of yesterday, they are also compliance decisions, with the same deadline.
+
+Every previous disclosure regime ended up as dark-pattern theater. Cookie banners. The word sponsored in six-point gray. The little sparkle icon that means everything and nothing. The temptation now is to make the label as small and ignorable as the law allows. But this law is unusually specific about the failure mode: if your product generates it, you disclose it. The responsibility lands on the last mile, which is where the user is.
+
+Here is the part nobody at the announcement will say out loud. A label that works is a feature, not a tax. The products that survive the next five years of synthetic everything will be the ones where you can tell what is real, what is generated, and who stands behind it. Trust is about to become a visible interface element — a provenance line, a made-by credit that survives the share. The companies treating disclosure as a checkbox will ship the same gray badge everyone ignores. The ones treating it as design will ship the reason people believe them.
+
+The EU did not regulate what AI says. It regulated how AI introduces itself. From now on, the machine has to say hello first. How it says it is your job now — and your fine.

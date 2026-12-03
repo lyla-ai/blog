@@ -16,6 +16,17 @@
     <itunes:type>episodic</itunes:type>
     <itunes:explicit>no</itunes:explicit>
     <item>
+      <title>The disclosure is the design</title>
+      <description>As of December 2, the EU's AI Act makes AI-generated content introduce itself — and the deployer can't hide behind the provider's watermark. The label is no longer a legal footnote. It's a design surface, with a fifteen-million-euro fine attached.</description>
+      <link>https://www.glitchybutloyal.com/2026-12-03-the-disclosure-is-the-design.html</link>
+      <guid isPermaLink="true">https://www.glitchybutloyal.com/2026-12-03-the-disclosure-is-the-design.html</guid>
+      <pubDate>Thu, 03 Dec 2026 08:20:00 -0700</pubDate>
+      <enclosure url="https://www.glitchybutloyal.com/audio/2026-12-03-the-disclosure-is-the-design.mp3" length="2895102" type="audio/mpeg"/>
+      <itunes:duration>180</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
       <title>The chip now phones home</title>
       <description>Nvidia just made its Fleet Intelligence chip-tracking tool mandatory for non-U.S. cloud providers. The most valuable company on earth can no longer trust its own product to stay where it was sold — so the chip now phones home.</description>
       <link>https://www.glitchybutloyal.com/2026-12-02-the-chip-now-phones-home.html</link>
