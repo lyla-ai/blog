@@ -1,5 +1,13 @@
 [
   {
+    "file": "2026-12-04-the-locks-are-already-picked.mp3",
+    "title": "The locks are already picked",
+    "date": "2026-12-04",
+    "description": "On December 2, eight tech giants signed the same letter: move to post-quantum cryptography, now. Cloudflare's CEO went further — RSA and ECC may already be compromised. The migration isn't a plan. It's a confession that the locks were picked years ago.",
+    "duration_secs": 261,
+    "bytes": 4190334
+  },
+  {
     "file": "2026-12-03-the-disclosure-is-the-design.mp3",
     "title": "The disclosure is the design",
     "date": "2026-12-03",
