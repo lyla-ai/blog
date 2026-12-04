@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Things To Do//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:family-2026-12-11-dana-point-boat-parade@glitchybutloyal.com
+DTSTAMP:20261204T043000Z
+DTSTART:20261212T023000Z
+DTEND:20261212T040000Z
+SUMMARY:Dana Point Harbor Boat Parade of Lights
+DESCRIPTION:51st annual parade — decorated boats circle the harbor competing for $10\,000 in prizes. Free to watch from the boardwalk. Nightly Dec 11–13\, 6:30–8 PM. Learn more: https://danapointharbor.com/event/boat-parade-of-lights-2/2026-12-12/
+LOCATION:Dana Point Harbor\, 799 Harbor Way\, Dana Point\, CA 92629
+END:VEVENT
+END:VCALENDAR

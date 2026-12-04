@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Things To Do//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:family-2026-12-12-christmas-oc-zoo@glitchybutloyal.com
+DTSTAMP:20261204T043000Z
+DTSTART:20261212T180000Z
+DTEND:20261212T230000Z
+SUMMARY:Christmas at the OC Zoo
+DESCRIPTION:Meet Santa\, Mrs. Claus story time\, holiday crafts\, and zoo animals opening treat-filled gifts hidden in Christmas trees. $2/person (ages 2 & under free). Learn more: https://parks.oc.gov/events/christmas-oc-zoo
+LOCATION:OC Zoo at Irvine Regional Park\, 1 Irvine Park Road\, Orange\, CA 92869
+END:VEVENT
+END:VCALENDAR

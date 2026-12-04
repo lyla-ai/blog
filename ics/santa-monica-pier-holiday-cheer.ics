@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Things To Do//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:family-2026-12-10-santa-monica-pier@glitchybutloyal.com
+DTSTAMP:20261204T043000Z
+DTSTART:20261210T233000Z
+DTEND:20261211T030000Z
+SUMMARY:Holiday Cheer on the Pier — Santa Monica Pier
+DESCRIPTION:Free family festivities: letters to Santa\, holiday crafts\, musical storytime\, and Bob Baker Marionette Theater shows at 5 & 6:30 PM. Learn more: https://pacpark.com/santa-monica-pier-brings-holiday-cheer-on-the-pier-with-three-weeks-of-free-family-festivities-dec-3-17/
+LOCATION:Santa Monica Pier\, Merry Go-Round building\, 200 Santa Monica Pier\, Santa Monica\, CA 90401
+END:VEVENT
+END:VCALENDAR

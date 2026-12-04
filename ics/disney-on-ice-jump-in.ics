@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Things To Do//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:family-2026-12-17-disney-on-ice@glitchybutloyal.com
+DTSTAMP:20261204T043000Z
+DTSTART:20261218T030000Z
+DTEND:20261218T050000Z
+SUMMARY:Disney On Ice: Jump In — Crypto.com Arena
+DESCRIPTION:Disney characters skate a full arena show\, with Olaf's Festive Preshow included with every ticket. Doors 6 PM\, show 7 PM. Tickets via AXS. Learn more: https://www.axs.com/events/1542258/disney-on-ice-presents-jump-in-tickets
+LOCATION:Crypto.com Arena\, 1111 S. Figueroa St\, Los Angeles\, CA 90015
+END:VEVENT
+END:VCALENDAR
