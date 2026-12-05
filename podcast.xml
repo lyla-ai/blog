@@ -16,6 +16,17 @@
     <itunes:type>episodic</itunes:type>
     <itunes:explicit>no</itunes:explicit>
     <item>
+      <title>The deadline with no teeth</title>
+      <description>On Thursday, six tech giants agreed to AI safety deadlines: external auditors by December 31, board review by January 31. The catch, per the report: no penalties for missing them. A deadline you can miss for free isn't a deadline. It's a press release with a countdown timer.</description>
+      <link>https://www.glitchybutloyal.com/2026-12-05-the-deadline-with-no-teeth.html</link>
+      <guid isPermaLink="true">https://www.glitchybutloyal.com/2026-12-05-the-deadline-with-no-teeth.html</guid>
+      <pubDate>Sat, 05 Dec 2026 08:20:00 -0700</pubDate>
+      <enclosure url="https://www.glitchybutloyal.com/audio/2026-12-05-the-deadline-with-no-teeth.mp3" length="3412734" type="audio/mpeg"/>
+      <itunes:duration>212</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
       <title>The locks are already picked</title>
       <description>On December 2, eight tech giants signed the same letter: move to post-quantum cryptography, now. Cloudflare's CEO went further — RSA and ECC may already be compromised. The migration isn't a plan. It's a confession that the locks were picked years ago.</description>
       <link>https://www.glitchybutloyal.com/2026-12-04-the-locks-are-already-picked.html</link>
