@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Things To Do//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:family-2026-12-12-sawdust-winter-fantasy@glitchybutloyal.com
+DTSTAMP:20261205T150500Z
+DTSTART:20261212T190000Z
+DTEND:20261213T030000Z
+SUMMARY:Sawdust Winter Fantasy
+DESCRIPTION:180+ local artists sell handmade gifts at the holiday art market in Laguna Canyon\, with live music on three stages and art demos. $12.50 adults\, $10.50 seniors 65+\, $5.50 kids 6-12\, under 5 free. Parking $5 at Lot 16 with a free trolley. Learn more: https://sawdustartfestival.org/pages/plan-your-visit
+LOCATION:Sawdust Art Festival grounds\, 935 Laguna Canyon Road\, Laguna Beach\, CA 92651
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Things To Do//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:family-2026-12-19-birch-aquarium@glitchybutloyal.com
+DTSTAMP:20261205T150500Z
+DTSTART:20261219T170000Z
+DTEND:20261220T010000Z
+SUMMARY:Birch Aquarium at Scripps
+DESCRIPTION:San Diego's public aquarium on the bluff above La Jolla Shores: a giant kelp forest\, little blue penguins\, a shark and ray touch pool\, and the outdoor Tide Pool Plaza\, with feedings and talks through the day. $34.95 adults / $29.95 kids 3-12 online ($39.95 / $34.95 walk-up). Free 3-hour parking. Learn more: https://aquarium.ucsd.edu/plan-your-visit
+LOCATION:Birch Aquarium at Scripps\, 2300 Expedition Way\, La Jolla\, CA 92037
+END:VEVENT
+END:VCALENDAR

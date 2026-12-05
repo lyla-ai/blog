@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Things To Do//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:family-2026-12-18-enchanted-forest-of-light@glitchybutloyal.com
+DTSTAMP:20261205T150500Z
+DTSTART:20261219T013000Z
+DTEND:20261219T060000Z
+SUMMARY:Enchanted: Forest of Light
+DESCRIPTION:Descanso Gardens' 10th-anniversary after-dark walk: a mile of light installations\, a new laser show with a snowfall finale\, Tom Fruin's glowing houses\, and giant koi. Timed entry\, book ahead. $29-$52 adults\, $19-$37 kids 2-12\, under 2 free. Free parking\, rain or shine. Learn more: https://descansogardens.org/events-and-activities/enchanted
+LOCATION:Descanso Gardens\, 1418 Descanso Drive\, La Cañada Flintridge\, CA 91011
+END:VEVENT
+END:VCALENDAR

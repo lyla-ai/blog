@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Things To Do//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:family-2026-12-19-lightscape-san-diego@glitchybutloyal.com
+DTSTAMP:20261205T150500Z
+DTSTART:20261220T010000Z
+DTEND:20261220T050000Z
+SUMMARY:Lightscape at San Diego Botanic Garden
+DESCRIPTION:Lightscape's fifth season: a mile-long trail with 20+ new light installations — Airquarium fish leaping over the Bamboo Pond\, Haze Arches\, Moon and Stars\, and the returning Winter Cathedral tunnel of light. Timed entry\, sold through Fever. From $28 adults / $18 kids\, 2 and under free. Parking $15 in advance. Learn more: https://sdbg.org
+LOCATION:San Diego Botanic Garden\, 300 Quail Gardens Drive\, Encinitas\, CA 92024
+END:VEVENT
+END:VCALENDAR

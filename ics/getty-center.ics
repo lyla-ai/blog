@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Things To Do//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:family-2026-12-13-getty-center@glitchybutloyal.com
+DTSTAMP:20261205T150500Z
+DTSTART:20261213T180000Z
+DTEND:20261214T023000Z
+SUMMARY:The Getty Center
+DESCRIPTION:Free admission (timed-entry reservation required) to the hilltop museum: Van Gogh's Irises\, the Central Garden\, and city views. On now: Instante/revelación: Moments in Mexican Photography through Jan 3. Parking $25 per car ($15 after 3pm). Some pavilion galleries are closed for renovation. Learn more: https://tickets.getty.edu/Online/default.asp?BOparam::WScontent::loadArticle::permalink=center
+LOCATION:Getty Center\, 1200 Getty Center Drive\, Los Angeles\, CA 90049
+END:VEVENT
+END:VCALENDAR
