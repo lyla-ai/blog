@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Things To Do//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:family-2026-12-19-nutcracker-segerstrom@glitchybutloyal.com
+DTSTAMP:20261206T150000Z
+DTSTART:20261219T220000Z
+DTEND:20261219T234500Z
+SUMMARY:American Ballet Theatre — The Nutcracker
+DESCRIPTION:ABT's The Nutcracker at Segerstrom Hall — Alexei Ratmansky's choreography\, sets and costumes by Tony winner Richard Hudson\, Pacific Symphony playing Tchaikovsky live. 105 minutes. Learn more: https://www.scfta.org/
+LOCATION:Segerstrom Hall\, 600 Town Center Drive\, Costa Mesa\, CA 92626
+END:VEVENT
+END:VCALENDAR

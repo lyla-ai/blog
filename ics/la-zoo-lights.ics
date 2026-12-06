@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Things To Do//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:family-2026-12-18-la-zoo-lights@glitchybutloyal.com
+DTSTAMP:20261206T150000Z
+DTSTART:20261219T020000Z
+DTEND:20261219T060000Z
+SUMMARY:L.A. Zoo Lights: Animals Aglow
+DESCRIPTION:Giant glowing lantern animals and light sculptures across the zoo after dark — plants\, pollinators\, marine creatures and Ice Age giants. Santa is there Dec 18-23. Timed entry\, 60-90 minutes\, free parking. Learn more: https://lazoo.org/plan-your-visit/special-experiences/zoo-lights-faqs/
+LOCATION:Los Angeles Zoo\, 5333 Zoo Drive\, Los Angeles\, CA 90027
+END:VEVENT
+END:VCALENDAR

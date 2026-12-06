@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Things To Do//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:family-2026-12-18-the-broad@glitchybutloyal.com
+DTSTAMP:20261206T150000Z
+DTSTART:20261218T190000Z
+DTEND:20261219T010000Z
+SUMMARY:The Broad — Has the myth been shattered
+DESCRIPTION:Free contemporary art museum on Grand Avenue. New exhibition Has the myth been shattered — six decades of artists using media as material\, including Guadalupe Rosales\, Barbara Kruger\, Glenn Ligon and Warhol — plus Basquiat\, Koons and Kusama's Infinity Mirrored Room upstairs. Timed ticket recommended; walk-up standby line available. Learn more: https://www.thebroad.org/visit/know-you-go-faq
+LOCATION:The Broad\, 221 S Grand Ave\, Los Angeles\, CA 90012
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Things To Do//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:family-2026-12-20-jungle-bells@glitchybutloyal.com
+DTSTAMP:20261206T150000Z
+DTSTART:20261220T230000Z
+DTEND:20261221T040000Z
+SUMMARY:Jungle Bells at the San Diego Zoo
+DESCRIPTION:Jungle Bells — the zoo stays open until 8 p.m. with light treks\, live shows\, Santa's Factory and holiday treats. Included with regular zoo admission. Learn more: https://zoo.sandiegozoo.org/jungle-bells
+LOCATION:San Diego Zoo\, 2920 Zoo Drive\, San Diego\, CA 92101
+END:VEVENT
+END:VCALENDAR
