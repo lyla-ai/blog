@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Things To Do//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:family-2026-12-20-merry-bright-sherman@glitchybutloyal.com
+DTSTAMP:20261207T151500Z
+DTSTART:20261221T010000Z
+DTEND:20261221T050000Z
+SUMMARY:Merry & Bright Nights — Sherman Library & Gardens
+DESCRIPTION:Merry & Bright Nights at Sherman Library & Gardens — the garden after dark with lights\, music\, Santa\, the Wishing Tree\, a holiday craft table\, a model train and a dance party. Timed entry at 5 or 7 PM; plan about 1-1.5 hours inside. Enter via Dahlia Avenue during construction. Learn more: https://experience.thesherman.org/merry-and-bright-nights
+LOCATION:Sherman Library & Gardens\, 2647 East Coast Highway\, Corona del Mar\, CA 92625
+END:VEVENT
+END:VCALENDAR

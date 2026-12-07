@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Things To Do//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:family-2026-12-19-grinch-old-globe@glitchybutloyal.com
+DTSTAMP:20261207T151500Z
+DTSTART:20261219T220000Z
+DTEND:20261219T232000Z
+SUMMARY:Dr. Seuss's How the Grinch Stole Christmas! — The Old Globe
+DESCRIPTION:Back for its 29th year\, The Old Globe's Grinch musical turns the Shiley Stage into snow-covered Who-ville\, with "You're a Mean One\, Mr. Grinch" and "Welcome\, Christmas." Running time 1 hour 20 minutes\, no intermission. Ages 3+. Learn more: https://www.theoldglobe.org/link/f8f33c697cee41779ca8d0986ff048a5.aspx
+LOCATION:Old Globe Theatre\, 1363 Old Globe Way\, San Diego\, CA 92101
+END:VEVENT
+END:VCALENDAR

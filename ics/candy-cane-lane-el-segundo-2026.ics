@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Things To Do//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:family-2026-12-20-candy-cane-lane-el-segundo@glitchybutloyal.com
+DTSTAMP:20261207T151500Z
+DTSTART:20261221T010000Z
+DTEND:20261221T060000Z
+SUMMARY:Candy Cane Lane — El Segundo
+DESCRIPTION:Candy Cane Lane in El Segundo — the 1200 block of East Acacia Avenue\, a Christmas tradition since 1949\, with every house and yard lit up and giant candy canes lining both curbs. Walking only; free Park & Ride shuttle loops from Recreation Park\, Library Park and Sycamore Park 4:30-10 PM. Learn more: https://www.elsegundo.gov/our-city/candy-cane-lane-in-el-segundo-information-for-visitors/candy-cane-lane-in-el-segundo-information-for-residents
+LOCATION:1200 block of E Acacia Ave\, El Segundo\, CA 90245
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Things To Do//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:family-2026-12-18-newport-boat-parade@glitchybutloyal.com
+DTSTAMP:20261207T151500Z
+DTSTART:20261219T023000Z
+DTEND:20261219T050000Z
+SUMMARY:Newport Beach Christmas Boat Parade
+DESCRIPTION:118th Newport Beach Christmas Boat Parade — decorated yachts\, boats\, kayaks and canoes sail the harbor\, plus nightly drone shows. Free to watch from Marina Park\, the largest public viewing spot on the route. Boats pass Marina Park around 6:54 PM. Learn more: https://www.christmasboatparade.com/
+LOCATION:Marina Park\, 1600 W Balboa Blvd\, Newport Beach\, CA 92663
+END:VEVENT
+END:VCALENDAR

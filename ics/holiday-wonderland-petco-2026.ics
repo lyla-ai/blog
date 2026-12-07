@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Things To Do//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:family-2026-12-19-holiday-wonderland-petco@glitchybutloyal.com
+DTSTAMP:20261207T151500Z
+DTSTART:20261220T000000Z
+DTEND:20261220T030000Z
+SUMMARY:Holiday Wonderland at Petco Park
+DESCRIPTION:Holiday Wonderland at Petco Park's Gallagher Square — a real-snow sledding hill\, grand carousel\, Christmas trains\, nightly snowfall under a 40-foot tree\, plus Santa\, the Grinch and holiday characters. Gates open 4 PM; most families spend 1-2 hours. Learn more: https://www.ticketmaster.com/holiday-wonderland-at-petco-park-tickets/artist/3990609
+LOCATION:Gallagher Square\, Petco Park\, 100 Park Blvd\, San Diego\, CA 92101
+END:VEVENT
+END:VCALENDAR
