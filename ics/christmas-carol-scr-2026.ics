@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//GlitchyButLoyal//Family Activities//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:christmas-carol-scr-20261219@glitchybutloyal.com
+DTSTAMP:20261208T150000Z
+DTSTART:20261219T223000Z
+DTEND:20261220T003000Z
+SUMMARY:A Christmas Carol at South Coast Repertory
+DESCRIPTION:SCR's 46th annual production of Dickens' A Christmas Carol on the Segerstrom Stage — festive music\, joyful dancing and Scrooge's one magical night. About two hours with one intermission. Ages 6 and up; children under 6 not admitted. Tickets from $57. Learn more: https://www.scr.org/plays/productions/26-27-season/a-christmas-carol
+LOCATION:South Coast Repertory\, Segerstrom Stage\, 655 Town Center Drive\, Costa Mesa\, CA 92626
+END:VEVENT
+END:VCALENDAR

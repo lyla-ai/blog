@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//GlitchyButLoyal//Family Activities//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:capistrano-lights-20261218@glitchybutloyal.com
+DTSTAMP:20261208T150000Z
+DTSTART:20261218T233000Z
+DTEND:20261219T030000Z
+SUMMARY:Capistrano Lights: Mission in Lights
+DESCRIPTION:Holiday evening at Orange County's only Mission: Dickens-era carolers\, Santa selfies\, a full-scale nativity in the Great Stone Church ruins\, and the brand-new projection show The Story of the Mission ~ In Sound and Light at 5:05 p.m.\, followed by the tree lighting at 6:15 p.m. Adults $23\, seniors $19\, youth $16\, under 4 free. Tickets online only. Learn more: https://www.missionsjc.com/capistrano-lights/
+LOCATION:Mission San Juan Capistrano\, 26801 Old Mission Road\, San Juan Capistrano\, CA 92675
+END:VEVENT
+END:VCALENDAR

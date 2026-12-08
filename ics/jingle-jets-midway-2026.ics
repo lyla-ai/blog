@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//GlitchyButLoyal//Family Activities//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:jingle-jets-midway-20261219@glitchybutloyal.com
+DTSTAMP:20261208T150000Z
+DTSTART:20261220T013000Z
+DTEND:20261220T050000Z
+SUMMARY:Jingle Jets at the USS Midway Museum
+DESCRIPTION:More than a million sparkling lights aboard a historic aircraft carrier: Santa in a flight suit\, carolers\, a model train display\, the Magical Penguin Search scavenger hunt\, and the new talking Christmas tree Admiral Evergreen. Adults $30\, youth (4-12) $20\, under 3 free. Tickets online only. Learn more: https://www.midway.org/event/jingle-jets-2026
+LOCATION:USS Midway Museum\, 910 N Harbor Drive\, San Diego\, CA 92101
+END:VEVENT
+END:VCALENDAR

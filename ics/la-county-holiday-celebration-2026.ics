@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//GlitchyButLoyal//Family Activities//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:la-county-holiday-celebration-20261220@glitchybutloyal.com
+DTSTAMP:20261208T150000Z
+DTSTART:20261220T190000Z
+DTEND:20261220T203000Z
+SUMMARY:L.A. County Holiday Celebration
+DESCRIPTION:The 67th annual L.A. County Holiday Celebration — Southern California's largest free holiday show — moves to Sunday for the first time\, with two identical 90-minute performances hosted by comedian Cristela Alonzo: Mexican folklórico\, gospel\, mariachi\, klezmer\, Filipino dance and more. Free; reserve tickets at holidaycelebration.org (released Dec 8-10 at 10 a.m.\, up to four per person)\, or join the standby line. Free parking in the Music Center garages. Learn more: https://holidaycelebration.org
+LOCATION:Dorothy Chandler Pavilion\, The Music Center\, 135 N Grand Ave\, Los Angeles\, CA 90012
+END:VEVENT
+END:VCALENDAR

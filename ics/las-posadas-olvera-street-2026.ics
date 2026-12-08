@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//GlitchyButLoyal//Family Activities//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:las-posadas-olvera-street-20261216@glitchybutloyal.com
+DTSTAMP:20261208T150000Z
+DTSTART:20261217T023000Z
+DTEND:20261217T040000Z
+SUMMARY:Las Posadas on Olvera Street
+DESCRIPTION:LA's oldest holiday tradition since 1930: a candlelit procession reenacting Mary and Joseph's search for shelter\, with a children's piñata at 6:30 p.m.\, music from Rondalla del Sol\, and free champurrado and pan dulce after. Free. Learn more: https://www.olvera-street.com/events
+LOCATION:Olvera Street\, Avila Adobe\, 125 Paseo de la Plaza\, Los Angeles\, CA 90012
+END:VEVENT
+END:VCALENDAR
