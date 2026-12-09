@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Things To Do//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:family-2026-12-22-grinchmas-universal-hollywood@glitchybutloyal.com
+DTSTAMP:20261209T150100Z
+DTSTART:20261222T170000Z
+DTEND:20261223T060000Z
+SUMMARY:Grinchmas at Universal Studios Hollywood
+DESCRIPTION:Grinchmas takes over Universal Plaza — a 65-foot tree\, meet the Grinch and Max\, Cindy-Lou Who storytime\, nightly tree-lighting snowfall\, plus Christmas in The Wizarding World of Harry Potter and the all-new Merry Minions. Included with park admission\; tickets from $99.95 online. Learn more: https://www.universalstudioshollywood.com/web/en/us/sales/winter
+LOCATION:Universal Studios Hollywood\, 100 Universal City Plaza\, Universal City\, CA 91608
+END:VEVENT
+END:VCALENDAR

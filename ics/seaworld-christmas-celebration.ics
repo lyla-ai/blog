@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Things To Do//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:family-2026-12-20-seaworld-christmas-celebration@glitchybutloyal.com
+DTSTAMP:20261209T150100Z
+DTSTART:20261220T170000Z
+DTEND:20261221T050000Z
+SUMMARY:SeaWorld San Diego Christmas Celebration
+DESCRIPTION:San Diego's biggest holiday event — over a million twinkling lights\, nightly snowfall\, the all-new Baby Shark's Christmas Adventure and Dolphin Island Christmas\, Clyde & Seamore's Christmas Special\, Santa's reindeer and a 30-foot tree lighting. Included with park admission. Learn more: https://seaworld.com/san-diego/events/christmas/
+LOCATION:SeaWorld San Diego\, 500 Sea World Dr\, San Diego\, CA 92109
+END:VEVENT
+END:VCALENDAR

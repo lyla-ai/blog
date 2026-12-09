@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Things To Do//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:family-2026-12-19-knotts-merry-farm@glitchybutloyal.com
+DTSTAMP:20261209T150100Z
+DTSTART:20261219T180000Z
+DTEND:20261220T060000Z
+SUMMARY:Knott's Merry Farm
+DESCRIPTION:Knott's Berry Farm turns into Knott's Merry Farm — Snoopy's all-new holiday ice show\, the Home for the Holidays revue\, strolling Calico Carolers\, nightly snow in Ghost Town\, Santa's Christmas Cabin and the Christmas Crafts Village. Included with park admission\; tickets from $65 online. Learn more: https://www.sixflags.com/knotts/events/merry-farm
+LOCATION:Knott's Berry Farm\, 8039 Beach Blvd\, Buena Park\, CA 90620
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Things To Do//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:family-2026-12-19-mission-inn-festival-of-lights@glitchybutloyal.com
+DTSTAMP:20261209T150100Z
+DTSTART:20261220T010000Z
+DTEND:20261220T060000Z
+SUMMARY:Mission Inn Festival of Lights
+DESCRIPTION:The 34th annual Festival of Lights — millions of holiday lights on the historic Mission Inn Hotel & Spa and along Main Street\, with live entertainment on the Benjamin Franklin Stage\, Santa visits and a Christmas makers market. Free to stroll. Learn more: https://RiversideCA.gov/fol/
+LOCATION:Mission Inn Hotel & Spa\, 3649 Mission Inn Ave\, Riverside\, CA 92501
+END:VEVENT
+END:VCALENDAR

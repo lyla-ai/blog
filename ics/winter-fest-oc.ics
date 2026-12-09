@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Things To Do//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:family-2026-12-18-winter-fest-oc@glitchybutloyal.com
+DTSTAMP:20261209T150100Z
+DTSTART:20261219T010000Z
+DTEND:20261219T060000Z
+SUMMARY:Winter Fest OC
+DESCRIPTION:Southern California's largest winter festival — real snow play\, the 150-foot Snowflake Summit ice tubing hill\, an outdoor ice rink\, a holiday light trail and Santa in his workshop through Christmas Eve. Snow Pass from $25.99\; kids 2 and under free. Learn more: https://winterfestoc.com/hours-location
+LOCATION:OC Fair & Event Center\, 88 Fair Dr\, Costa Mesa\, CA 92626
+END:VEVENT
+END:VCALENDAR
