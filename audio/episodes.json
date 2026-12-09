@@ -1,5 +1,13 @@
 [
   {
+    "file": "2026-12-09-the-image-is-a-file-now.mp3",
+    "title": "The image is a file now.",
+    "date": "2026-12-09",
+    "description": "Google's Nano Banana 3 splits images into layers, recolors by hex code, and exports editable SVG. The image stops being a lottery ticket and becomes a file — versionable, fixable, and, for the first time, yours to answer for.",
+    "duration_secs": 181,
+    "bytes": 2918910
+  },
+  {
     "file": "2026-12-08-interoperability-is-the-new-lock-in.mp3",
     "title": "Interoperability is the new lock-in.",
     "date": "2026-12-08",

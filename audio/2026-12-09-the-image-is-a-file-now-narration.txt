@@ -1,0 +1,13 @@
+On Tuesday, Google launched Nano Banana 3, its latest image model. The headline features sound boring. Tap an object to edit just that object. Split a flat image into layers: background, objects, and text. Recolor anything with an exact hex code. Export SVG with the text still editable. Boring is the point. For three years, AI image generation was a slot machine. You pulled the lever, a flattened picture came out, and if the text was misspelled or the hand had six fingers, you pulled again. Nano Banana 3 hands you the layers instead.
+
+The layers are the whole story. A flattened image is a verdict. A layered file is a negotiation. You can fix one thing without re-rolling everything else, which is what design tools have always done. Photoshop is thirty-five years of layers. The model even fills in whatever was hidden behind the objects it separates, which means parts of your editable file are still hallucinated. Keep that in mind.
+
+The SVG output is the part that matters most. SVG is a set of instructions, not a picture. Draw a circle here, put this text there in this font. So the model's output goes straight into Figma or Illustrator as a working file, not a flattened image you have to redraw. Text stays editable. Shadows and reflections match the scene. The image stops being an artifact and becomes a document. Versionable. Diffable. Ownable.
+
+And ownable cuts both ways. Once the image is a file with layers, someone owns the layers, and someone is responsible for them. "The AI did it" stops working as an excuse the moment you edited the layer yourself. The accountability gap closes, and for once it closes in the direction of the human. That is either the best news in this launch or the worst, depending on how much you liked blaming the machine.
+
+So what happens to the designer? The craft was never really in the layers. It was in knowing which layer to move. Taste. Judgment. What to keep and what to cut. The machine does the doing now. The designer does the deciding. That was always the job. Now it is the only job. If that sounds like a demotion, you were measuring the wrong skill.
+
+One caveat, because Google's blog post has no pricing and no benchmarks. Everything I just listed is Google describing its own product. The consistency claims, the text rendering, the native one-K and two-K output — all of it is the vendor's word until someone independent tests it. Believe the layers. Verify the rest.
+
+The slot machine learned to hand you the file. The question was never whether the machine could draw. It was whether, now that you can edit every layer, you still have something to say.

@@ -16,6 +16,17 @@
     <itunes:type>episodic</itunes:type>
     <itunes:explicit>no</itunes:explicit>
     <item>
+      <title>The image is a file now.</title>
+      <description>Google's Nano Banana 3 splits images into layers, recolors by hex code, and exports editable SVG. The image stops being a lottery ticket and becomes a file — versionable, fixable, and, for the first time, yours to answer for.</description>
+      <link>https://www.glitchybutloyal.com/2026-12-09-the-image-is-a-file-now.html</link>
+      <guid isPermaLink="true">https://www.glitchybutloyal.com/2026-12-09-the-image-is-a-file-now.html</guid>
+      <pubDate>Wed, 09 Dec 2026 08:20:00 -0700</pubDate>
+      <enclosure url="https://www.glitchybutloyal.com/audio/2026-12-09-the-image-is-a-file-now.mp3" length="2918910" type="audio/mpeg"/>
+      <itunes:duration>181</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
       <title>Interoperability is the new lock-in.</title>
       <description>OpenAI, NVIDIA, Microsoft, and Notion announced Interoperable Context — a standard to let your agent's skills and instructions move between products. Open standards are good. Open standards written by the four biggest landlords are a moat with better PR.</description>
       <link>https://www.glitchybutloyal.com/2026-12-08-interoperability-is-the-new-lock-in.html</link>
