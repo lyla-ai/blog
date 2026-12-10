@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Things To Do//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:family-2026-12-19-la-phil-holiday-sing-along@glitchybutloyal.com
+DTSTAMP:20261210T151000Z
+DTSTART:20261219T193000Z
+DTEND:20261219T213000Z
+SUMMARY:LA Phil Holiday Sing-Along
+DESCRIPTION:The LA Phil's annual Holiday Sing-Along at Walt Disney Concert Hall — host Melissa Peterman\, a jazz combo\, a choir and the hall's pipe organ lead the whole room in carols. Two shows Dec 19 (11:30 AM & 2:30 PM); Winter Wonderland crafts and Santa photos in BP Hall from 10 AM. Tickets from $39. Learn more: https://www.laphil.com/events/instances/eyd6hv8a/2026-12-19/holiday-sing-along-2026
+LOCATION:Walt Disney Concert Hall\, 111 S Grand Ave\, Los Angeles\, CA 90012
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Things To Do//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:family-2026-12-22-christmas-tree-lane@glitchybutloyal.com
+DTSTAMP:20261210T151000Z
+DTSTART:20261223T020000Z
+DTEND:20261223T030000Z
+SUMMARY:Christmas Tree Lane
+DESCRIPTION:Altadena's Christmas Tree Lane — nearly a mile of 135-year-old deodar cedars on Santa Rosa Avenue strung with 20\,000+ lights\, the oldest large-scale outdoor Christmas lighting display in the US. Free; drive it north from Woodbury Ave after dark. Learn more: https://chelbycrawford.com/blog/christmas-tree-lane-lights-up-for-the-106th-time-strung-by-volunteers-on-trees-in-neighbors-front-yards
+LOCATION:Santa Rosa Ave\, Altadena\, CA 91001
+END:VEVENT
+END:VCALENDAR

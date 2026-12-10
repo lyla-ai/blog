@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Things To Do//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:family-2026-12-21-skating-by-the-sea@glitchybutloyal.com
+DTSTAMP:20261210T151000Z
+DTSTART:20261222T010000Z
+DTEND:20261222T023000Z
+SUMMARY:Skating by the Sea
+DESCRIPTION:Hotel del Coronado's beachfront ice rink on the Windsor Lawn — 90-minute sessions with skate rental included\, the Pacific on one side and the red-turreted Del on the other. Proceeds support Make-A-Wish San Diego. Tickets $45. Learn more: https://www.hoteldel.com/events/skating-by-the-sea/
+LOCATION:Hotel del Coronado\, 1500 Orange Ave\, Coronado\, CA 92118
+END:VEVENT
+END:VCALENDAR

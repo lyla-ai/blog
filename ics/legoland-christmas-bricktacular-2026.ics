@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Things To Do//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:family-2026-12-20-legoland-christmas-bricktacular@glitchybutloyal.com
+DTSTAMP:20261210T151000Z
+DTSTART:20261220T180000Z
+DTEND:20261221T030000Z
+SUMMARY:LEGOLAND Christmas Bricktacular
+DESCRIPTION:LEGOLAND California turns into a LEGO holiday wonderland — a 35-foot LEGO Christmas tree (366\,481 bricks)\, LEGO Santa meet-and-greets\, the new Brickmas (W)rap Battle Show and Yeti character\, plus fireworks at night. Included with park admission; tickets from $69 online. Learn more: https://www.legoland.com/california/our-company/blog/legoland-christmas-bricktacular-guide/
+LOCATION:LEGOLAND California\, 1 Legoland Dr\, Carlsbad\, CA 92008
+END:VEVENT
+END:VCALENDAR

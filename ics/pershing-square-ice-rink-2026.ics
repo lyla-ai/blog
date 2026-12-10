@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Things To Do//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:family-2026-12-17-pershing-square-ice-rink@glitchybutloyal.com
+DTSTAMP:20261210T151000Z
+DTSTART:20261218T033000Z
+DTEND:20261218T043000Z
+SUMMARY:Holiday Ice Rink Pershing Square
+DESCRIPTION:Downtown LA's outdoor holiday rink under the skyline — 60-minute sessions with skate rental included. Thursday Dec 17 is a DJ Spotlight night (7:30 & 9 PM sessions). Tickets $23.32. Learn more: https://holidayicerinkdowntownla.com/ice-skating-downtown-la/
+LOCATION:Pershing Square\, 532 S Olive St\, Los Angeles\, CA 90013
+END:VEVENT
+END:VCALENDAR
