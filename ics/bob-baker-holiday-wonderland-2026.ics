@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family things to do//EN
+BEGIN:VEVENT
+UID:bob-baker-holiday-wonderland-2026@glitchybutloyal.com
+DTSTAMP:20261211T150000Z
+DTSTART:20261219T183000Z
+DTEND:20261219T193000Z
+SUMMARY:A Holiday Wonderland Special — sensory-friendly show
+DESCRIPTION:Bob Baker’s puppet holiday revue, styled like a vintage TV special, in a sensory-friendly performance with reduced volume and lighting changes and a quiet lobby space. About one hour, all ages. Learn more: https://www.bobbakermarionettetheater.com/holiday-wonderland-special
+LOCATION:Bob Baker Marionette Theater\, 4949 York Boulevard, Los Angeles, CA 90042
+END:VEVENT
+END:VCALENDAR

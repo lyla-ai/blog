@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family things to do//EN
+BEGIN:VEVENT
+UID:bowers-holiday-storytime-2026@glitchybutloyal.com
+DTSTAMP:20261211T150000Z
+DTSTART:20261219T183000Z
+DTEND:20261219T200000Z
+SUMMARY:Holiday Storytime at Bowers Museum
+DESCRIPTION:Author Shannon Scharkey reads “The Great Danes: Santa’s Reindeer Auditions” in the galleries, followed by a simple art project. Free book copies while supplies last, and general museum admission is free for the program. Learn more: https://www.travelsantaana.com/blog/post/holiday-events-in-santa-ana-your-2026-guide/
+LOCATION:Bowers Museum, John M. Lee Court\, 2002 N. Main St., Santa Ana, CA 92706
+END:VEVENT
+END:VCALENDAR

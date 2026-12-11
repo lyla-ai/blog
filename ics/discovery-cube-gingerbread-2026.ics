@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family things to do//EN
+BEGIN:VEVENT
+UID:discovery-cube-gingerbread-2026@glitchybutloyal.com
+DTSTAMP:20261211T150000Z
+DTSTART:20261220T160000Z
+DTEND:20261221T010000Z
+SUMMARY:Gingerbread Wonderland + Sensory Friendly Morning
+DESCRIPTION:Start with the quieter Sensory Friendly Morning, then stay for 200+ gingerbread creations, a light tunnel, indoor toboggan slide, and hands-on holiday science. Your ticket covers the whole day. Learn more: https://www.discoverycube.org/orange-county/events/
+LOCATION:Discovery Cube Orange County\, 2500 N. Main St., Santa Ana, CA 92705
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family things to do//EN
+BEGIN:VEVENT
+UID:aquarium-holidays-2026@glitchybutloyal.com
+DTSTAMP:20261211T150000Z
+DTSTART:20261220T170000Z
+DTEND:20261221T010000Z
+SUMMARY:Aquarium Holidays — final day
+DESCRIPTION:Last day for Elf in the Kelp, weekend Surfer Santa, holiday films, and festive decor through the galleries — a full aquarium day with the holiday layer on top. Learn more: https://www.aquariumofpacific.org/events/info/aquarium_holidays
+LOCATION:Aquarium of the Pacific\, 100 Aquarium Way, Long Beach, CA 90802
+END:VEVENT
+END:VCALENDAR

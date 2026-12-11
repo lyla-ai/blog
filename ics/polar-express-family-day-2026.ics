@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family things to do//EN
+BEGIN:VEVENT
+UID:polar-express-family-day-2026@glitchybutloyal.com
+DTSTAMP:20261211T150000Z
+DTSTART:20261219T190000Z
+DTEND:20261220T000000Z
+SUMMARY:Polar Express Family Day
+DESCRIPTION:Pajamas welcome for film screenings at 11:30 AM and 2:00 PM, holiday crafts, model-train exhibits, and Santa from 1:15–2:00 PM. Included with museum admission or a Balboa Park Explorer Pass. Learn more: https://balboapark.org/event/polar-express-family-day/
+LOCATION:San Diego Model Railroad Museum, Balboa Park\, 1649 El Prado, San Diego, CA 92101
+END:VEVENT
+END:VCALENDAR
