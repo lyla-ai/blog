@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family things to do//EN
+BEGIN:VEVENT
+UID:grove-nightly-snowfall-2026@glitchybutloyal.com
+DTSTAMP:20261212T150000Z
+DTSTART:20261224T020000Z
+DTEND:20261224T023000Z
+SUMMARY:Nightly Snowfall at The Grove
+DESCRIPTION:Free snowfall over The Grove's park and giant tree at 6pm and 8pm nightly through Dec 31. Learn more: https://thegrovela.com/events/nightly-snowfall-2/
+LOCATION:The Grove\, 189 The Grove Drive\, Los Angeles\, CA 90036
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family things to do//EN
+BEGIN:VEVENT
+UID:noel-noel-rady-shell-2026@glitchybutloyal.com
+DTSTAMP:20261212T150000Z
+DTSTART:20261220T020000Z
+DTEND:20261220T043000Z
+SUMMARY:Noel Noel — San Diego Symphony at The Rady Shell
+DESCRIPTION:Christmas classics and sing-alongs with the San Diego Symphony Orchestra, Master Chorale and Children's Choir, plus guest Jason Mraz. Tickets $45-$103. Learn more: https://www.sandiegosymphony.org/performances/noel-noel-2026-rady-shell/
+LOCATION:The Rady Shell at Jacobs Park\, 222 Marina Park Way\, San Diego\, CA 92101
+END:VEVENT
+END:VCALENDAR

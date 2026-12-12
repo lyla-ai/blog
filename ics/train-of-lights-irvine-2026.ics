@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family things to do//EN
+BEGIN:VEVENT
+UID:train-of-lights-irvine-2026@glitchybutloyal.com
+DTSTAMP:20261212T150000Z
+DTSTART:20261227T010000Z
+DTEND:20261227T050000Z
+SUMMARY:Train of Lights — Irvine Park Railroad
+DESCRIPTION:Ride the 1-mile loop through thousands of holiday lights; Santa's Village is free to enter. Train tickets $11-$17 by hour, reservations required. Learn more: https://www.irvineparkrailroad.com/events/train-of-lights/
+LOCATION:Irvine Park Railroad\, 1 Irvine Park Rd\, Orange\, CA 92869
+END:VEVENT
+END:VCALENDAR

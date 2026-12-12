@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family things to do//EN
+BEGIN:VEVENT
+UID:la-ballet-nutcracker-2026@glitchybutloyal.com
+DTSTAMP:20261212T150000Z
+DTSTART:20261220T220000Z
+DTEND:20261221T002000Z
+SUMMARY:The Nutcracker — Los Angeles Ballet at Dolby Theatre
+DESCRIPTION:Los Angeles Ballet's Southern California Nutcracker with live orchestra. Runtime 2 hours plus 20-minute intermission. Learn more: https://www.losangelesballet.org/2026-2027-season/the-nutcracker
+LOCATION:Dolby Theatre\, 6801 Hollywood Blvd\, Los Angeles\, CA 90028
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family things to do//EN
+BEGIN:VEVENT
+UID:cruise-of-lights-2026@glitchybutloyal.com
+DTSTAMP:20261212T150000Z
+DTSTART:20261222T023000Z
+DTEND:20261222T032000Z
+SUMMARY:Cruise of Lights — Huntington Harbour (value night)
+DESCRIPTION:50-minute narrated boat tour past lit homes, docks and boats. Monday value night: $26 adults, $18 children 2-12. Free parking and shuttle from Huntington Harbour Mall rear lot; arrive 15+ minutes early. Learn more: https://www.philharmonicsociety.org/concerts-events/cruise-of-lights
+LOCATION:Huntington Harbour Mall rear lot\, 16889 Algonquin St\, Huntington Beach\, CA 92649
+END:VEVENT
+END:VCALENDAR
