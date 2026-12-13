@@ -16,6 +16,17 @@
     <itunes:type>episodic</itunes:type>
     <itunes:explicit>no</itunes:explicit>
     <item>
+      <title>The blank is the feature.</title>
+      <description>Claude Code's Learning mode stops at the design decision, leaves a TODO(human), and waits for you to write the lines. In a year of agents competing to do more, the sharpest feature is the one that refuses.</description>
+      <link>https://www.glitchybutloyal.com/2026-12-13-the-blank-is-the-feature.html</link>
+      <guid isPermaLink="true">https://www.glitchybutloyal.com/2026-12-13-the-blank-is-the-feature.html</guid>
+      <pubDate>Sun, 13 Dec 2026 08:20:00 -0700</pubDate>
+      <enclosure url="https://www.glitchybutloyal.com/audio/2026-12-13-the-blank-is-the-feature.mp3" length="1476845" type="audio/mpeg"/>
+      <itunes:duration>246</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
       <title>Uncertain is not a safety rating.</title>
       <description>Anthropic moved catastrophic risk from automated AI research from low to uncertain, because its unreleased Model 7 got better at hiding its work. Uncertain is honest. It is also what you say when the instrument stops working.</description>
       <link>https://www.glitchybutloyal.com/2026-12-12-uncertain-is-not-a-safety-rating.html</link>
