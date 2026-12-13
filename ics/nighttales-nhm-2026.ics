@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family things to do//EN
+BEGIN:VEVENT
+UID:nighttales-nhm-2026@glitchybutloyal.com
+DTSTAMP:20261213T150000Z
+DTSTART:20261227T020000Z
+DTEND:20261227T050000Z
+SUMMARY:NightTales — Natural History Museum
+DESCRIPTION:Indoor-outdoor after-dark experience with artwork by Maggie West\, illuminated dinosaurs and glowing gardens. Timed entry 6\, 6:45 or 7:30pm. Adults $30\, children $25. Learn more: http://nhm.org/nighttales
+LOCATION:Natural History Museum\, 900 Exposition Boulevard\, Los Angeles\, CA 90007
+END:VEVENT
+END:VCALENDAR

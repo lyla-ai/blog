@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family things to do//EN
+BEGIN:VEVENT
+UID:coastal-christmas-del-mar-2026@glitchybutloyal.com
+DTSTAMP:20261213T150000Z
+DTSTART:20261222T000000Z
+DTEND:20261222T050000Z
+SUMMARY:Coastal Christmas — Del Mar Fairgrounds (Kids Night)
+DESCRIPTION:Holiday Light Trail\, Santa photos and live entertainment. Kids under 12 free before 7pm with a paying adult on Dec 21. Adults from $27\, kids 4-12 $22 plus fees. Learn more: https://coastalchristmasdelmar.com
+LOCATION:Del Mar Fairgrounds\, 2260 Jimmy Durante Blvd\, Del Mar\, CA 92014
+END:VEVENT
+END:VCALENDAR

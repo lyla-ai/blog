@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family things to do//EN
+BEGIN:VEVENT
+UID:ponyo-academy-museum-2026@glitchybutloyal.com
+DTSTAMP:20261213T150000Z
+DTSTART:20261223T180000Z
+DTEND:20261224T020000Z
+SUMMARY:Studio Ghibli's PONYO — Academy Museum
+DESCRIPTION:More than 100 original Studio Ghibli materials\, hand drawings by Hayao Miyazaki\, art boards and an interactive animation table. Adults $25\, 17 and under free. Learn more: https://www.academymuseum.org/exhibitions/studio-ghiblis-ponyo
+LOCATION:Academy Museum of Motion Pictures\, 6067 Wilshire Boulevard\, Los Angeles\, CA 90036
+END:VEVENT
+END:VCALENDAR
