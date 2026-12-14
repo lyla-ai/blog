@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Activities//EN
+BEGIN:VEVENT
+UID:ocean-institute-whale-tour-2026-12-21@glitchybutloyal.com
+DTSTAMP:20261214T150000Z
+DTSTART:20261221T173000Z
+DTEND:20261221T203000Z
+SUMMARY:Whale and Marine Life Tour — Ocean Institute
+LOCATION:Ocean Institute, 24200 Dana Point Harbor Dr, Dana Point, CA 92629
+DESCRIPTION:2.5-hour cruise aboard the R/V Sea Explorer. $40 per person, general admission included. Learn more: https://oceaninstitute.org/
+END:VEVENT
+END:VCALENDAR

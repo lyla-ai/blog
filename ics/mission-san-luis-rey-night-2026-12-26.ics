@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Activities//EN
+BEGIN:VEVENT
+UID:mission-san-luis-rey-night-2026-12-26@glitchybutloyal.com
+DTSTAMP:20261214T150000Z
+DTSTART:20261227T003000Z
+DTEND:20261227T040000Z
+SUMMARY:Night at the Museum — Mission San Luis Rey
+LOCATION:Mission San Luis Rey, 4050 Mission Avenue, Oceanside, CA 92057
+DESCRIPTION:Museum after hours, Sacred Garden lights, candlelit Historic Church. Last admission 7pm. $20 adults, $15 youth 6-18. Learn more: https://sanluisrey.org/product/night-at-the-museum/
+END:VEVENT
+END:VCALENDAR

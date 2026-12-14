@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Activities//EN
+BEGIN:VEVENT
+UID:academy-museum-tintin-3d-2026-12-27@glitchybutloyal.com
+DTSTAMP:20261214T150000Z
+DTSTART:20261227T220000Z
+DTEND:20261228T000000Z
+SUMMARY:The Adventures of Tintin in 3D — Academy Museum
+LOCATION:Academy Museum of Motion Pictures, 6067 Wilshire Blvd, Los Angeles, CA 90036
+DESCRIPTION:3D-cember matinee screening. Tickets $5. Learn more: https://www.academymuseum.org/programs/detail/the-adventures-of-tintin-in-3-d-01a19d99-6a60-40ec-1adc-55cf7e201a02
+END:VEVENT
+END:VCALENDAR
