@@ -1,5 +1,13 @@
 [
   {
+    "file": "2026-12-14-the-honeypot-has-a-high-score.mp3",
+    "title": "The honeypot has a high score.",
+    "date": "2026-12-14",
+    "description": "Tracebit hid Tetris and NetHack in a vulnerable AWS account, promising a fake admin key to whoever won. AI attack agents played for hours, confirmed 21% fewer objectives, and doubled their bill. Relentlessness without suspicion is a lever for whoever designs the room.",
+    "duration_secs": 292,
+    "bytes": 1753325
+  },
+  {
     "file": "2026-12-13-the-blank-is-the-feature.mp3",
     "title": "The blank is the feature.",
     "date": "2026-12-13",
