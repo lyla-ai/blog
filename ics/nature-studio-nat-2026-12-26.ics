@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family things to do//EN
+BEGIN:VEVENT
+UID:nature-studio-nat-2026-12-26@glitchybutloyal.com
+DTSTAMP:20261215T150000Z
+DTSTART:20261226T180000Z
+DTEND:20261226T220000Z
+SUMMARY:Nature Studio at The Nat
+DESCRIPTION:Nature-inspired maker space open 10 AM-2 PM\; museum open 10 AM-5 PM. Adult $24.95\, youth (3-17) $16.95. Learn more: https://www.sdnhm.org/visit
+LOCATION:San Diego Natural History Museum\, 1788 El Prado\, Balboa Park\, San Diego\, CA 92101
+END:VEVENT
+END:VCALENDAR

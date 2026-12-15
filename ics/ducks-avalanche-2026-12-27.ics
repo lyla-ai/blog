@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family things to do//EN
+BEGIN:VEVENT
+UID:ducks-avalanche-2026-12-27@glitchybutloyal.com
+DTSTAMP:20261215T150000Z
+DTSTART:20261228T010000Z
+DTEND:20261228T033000Z
+SUMMARY:Anaheim Ducks vs Colorado Avalanche
+DESCRIPTION:Puck drop 5 PM. Tickets via Ticketmaster\, prices vary by seat. Learn more: https://www.ticketmaster.com/anaheim-ducks-tickets/artist/805893
+LOCATION:Honda Center\, 2695 E. Katella\, Anaheim\, CA 92806
+END:VEVENT
+END:VCALENDAR

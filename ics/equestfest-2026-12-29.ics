@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family things to do//EN
+BEGIN:VEVENT
+UID:equestfest-2026-12-29@glitchybutloyal.com
+DTSTAMP:20261215T150000Z
+DTSTART:20261229T180000Z
+DTEND:20261229T230000Z
+SUMMARY:Equestfest - Tournament of Roses
+DESCRIPTION:Gates 10 AM\, equestrian show noon-3 PM. General admission $26.50\, children 5 and under free\, parking $20. Learn more: https://tournamentofroses.com/event/equestfest/
+LOCATION:Los Angeles Equestrian Center\, 480 W. Riverside Dr.\, Burbank\, CA 91506
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family things to do//EN
+BEGIN:VEVENT
+UID:hello-again-ocma-2026-12-27@glitchybutloyal.com
+DTSTAMP:20261215T150000Z
+DTSTART:20261227T190000Z
+DTEND:20261228T020000Z
+SUMMARY:Hello Again at UC Irvine Langson OCMA
+DESCRIPTION:Free admission. California art exhibition on view through April 11\, 2027. Learn more: https://langson.uci.edu/exhibition/hello-again/
+LOCATION:UC Irvine Langson Orange County Museum of Art\, 3333 Avenue of the Arts\, Costa Mesa\, CA 92626
+END:VEVENT
+END:VCALENDAR

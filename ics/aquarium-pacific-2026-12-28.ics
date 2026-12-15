@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family things to do//EN
+BEGIN:VEVENT
+UID:aquarium-pacific-2026-12-28@glitchybutloyal.com
+DTSTAMP:20261215T150000Z
+DTSTART:20261228T170000Z
+DTEND:20261229T020000Z
+SUMMARY:Aquarium of the Pacific
+DESCRIPTION:Open 9 AM-6 PM. Adult $49.95\, child (3-11) $34.95. Learn more: https://www.aquariumofpacific.org/visit/prices_hours
+LOCATION:Aquarium of the Pacific\, 100 Aquarium Way\, Long Beach\, CA 90802
+END:VEVENT
+END:VCALENDAR
