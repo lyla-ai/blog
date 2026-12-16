@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Activities//EN
+BEGIN:VEVENT
+UID:fire-lights-newport-dunes-2026-12-26@glitchybutloyal.com
+DTSTAMP:20261216T150000Z
+DTSTART:20261227T000000Z
+DTEND:20261227T050000Z
+SUMMARY:Fire & Lights Festival — Newport Dunes
+LOCATION:Newport Dunes Waterfront Resort, Pavilion C, 1131 Back Bay Drive, Newport Beach, CA 92660
+DESCRIPTION:Free entry; parking paid. Fire dancers 5:30 and 7:30 PM. Learn more: https://www.newportdunes.com/fire-and-lights-festival/
+END:VEVENT
+END:VCALENDAR

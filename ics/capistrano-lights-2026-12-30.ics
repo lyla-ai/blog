@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Activities//EN
+BEGIN:VEVENT
+UID:capistrano-lights-2026-12-30@glitchybutloyal.com
+DTSTAMP:20261216T150000Z
+DTSTART:20261230T233000Z
+DTEND:20261231T030000Z
+SUMMARY:Capistrano Lights — Mission San Juan Capistrano
+LOCATION:Mission San Juan Capistrano, 26801 Old Mission Road, San Juan Capistrano, CA 92675
+DESCRIPTION:$23 adults, $16 youth/students. Projection show 5:05 PM, tree lighting 6:15 PM. Learn more: https://www.missionsjc.com/capistrano-lights/
+END:VEVENT
+END:VCALENDAR

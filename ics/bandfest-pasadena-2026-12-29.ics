@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Activities//EN
+BEGIN:VEVENT
+UID:bandfest-pasadena-2026-12-29@glitchybutloyal.com
+DTSTAMP:20261216T150000Z
+DTSTART:20261229T220000Z
+DTEND:20261230T000000Z
+SUMMARY:Bandfest — Pasadena City College
+LOCATION:Robinson Stadium, Pasadena City College, 1570 E. Colorado Blvd., Pasadena, CA 91106
+DESCRIPTION:$26.50 general admission, ages 5 and under free. Tickets online only. Learn more: https://tournamentofroses.com/event/bandfest/
+END:VEVENT
+END:VCALENDAR

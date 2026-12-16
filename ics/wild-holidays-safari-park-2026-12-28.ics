@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Activities//EN
+BEGIN:VEVENT
+UID:wild-holidays-safari-park-2026-12-28@glitchybutloyal.com
+DTSTAMP:20261216T150000Z
+DTSTART:20261229T000000Z
+DTEND:20261229T040000Z
+SUMMARY:Wild Holidays — San Diego Zoo Safari Park
+LOCATION:San Diego Zoo Safari Park, 15500 San Pasqual Valley Road, Escondido, CA 92027
+DESCRIPTION:Included with admission. Lights 5-8 PM. Learn more: https://sdzsafaripark.org/wild-holidays
+END:VEVENT
+END:VCALENDAR
