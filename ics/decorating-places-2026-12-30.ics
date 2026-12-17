@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family things to do//EN
+BEGIN:VEVENT
+UID:decorating-places-2026-12-30@glitchybutloyal.com
+DTSTAMP:20261217T150000Z
+DTSTART:20261230T180000Z
+DTEND:20261231T030000Z
+SUMMARY:Decorating Places - Rose Parade Float Viewing
+DESCRIPTION:Watch Rose Parade floats get their final floral touches. $31.50 on Dec 30\, children 5 and under free\; tickets online only\, last entry 6 PM. Learn more: https://tournamentofroses.com/event/decorating-places/
+LOCATION:Rosemont Pavilion\, 700 Seco Street\, Pasadena\, CA 91103
+END:VEVENT
+END:VCALENDAR

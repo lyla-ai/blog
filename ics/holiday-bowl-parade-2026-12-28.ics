@@ -1,13 +1,13 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Lyla//Family Activities//EN
+PRODID:-//Lyla//Family things to do//EN
 BEGIN:VEVENT
 UID:holiday-bowl-parade-2026-12-28@glitchybutloyal.com
-DTSTAMP:20261214T150000Z
+DTSTAMP:20261217T150000Z
 DTSTART:20261228T160000Z
 DTEND:20261228T190000Z
 SUMMARY:Port of San Diego Holiday Bowl Parade
-LOCATION:North Harbor Drive, downtown San Diego, CA
-DESCRIPTION:Giant balloons, bands and floats along the bayfront. Street-side viewing free. 5K starts 7:45am; roads close 6:30-11:45am. Learn more: https://holidaybowl.com/holiday-bowl-parade/
+DESCRIPTION:Giant balloons\, marching bands\, floats and drill teams along the bayfront. Street-side viewing is free. Learn more: https://holidaybowl.com/holiday-bowl-parade/
+LOCATION:North Harbor Drive\, San Diego\, CA (County Administration Building to Seaport Village)
 END:VEVENT
 END:VCALENDAR

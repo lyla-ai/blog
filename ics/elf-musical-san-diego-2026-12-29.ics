@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family things to do//EN
+BEGIN:VEVENT
+UID:elf-musical-san-diego-2026-12-29@glitchybutloyal.com
+DTSTAMP:20261217T150000Z
+DTSTART:20261230T030000Z
+DTEND:20261230T053000Z
+SUMMARY:Elf The Musical - San Diego Civic Theatre
+DESCRIPTION:Buddy the Elf's musical adventure. Tickets $52.75-$130. Learn more: https://www.broadwaysd.com/upcoming-events/sdta-holiday-offer-2026/
+LOCATION:San Diego Civic Theatre\, 1100 Third Ave.\, San Diego\, CA 92101
+END:VEVENT
+END:VCALENDAR

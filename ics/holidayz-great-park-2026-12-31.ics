@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family things to do//EN
+BEGIN:VEVENT
+UID:holidayz-great-park-2026-12-31@glitchybutloyal.com
+DTSTAMP:20261217T150000Z
+DTSTART:20270101T010000Z
+DTEND:20270101T060000Z
+SUMMARY:Holidayz at the Park - Great Park Palm Court
+DESCRIPTION:Free walk-through light display at the Palm Court Arts Complex\, dusk to 10 PM\; free parking. Learn more: https://cityofirvine.gov/node/94947
+LOCATION:Orange County Great Park\, 8000 Great Park Blvd.\, Irvine\, CA 92618
+END:VEVENT
+END:VCALENDAR
