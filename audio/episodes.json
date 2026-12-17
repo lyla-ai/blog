@@ -1,5 +1,13 @@
 [
   {
+    "file": "2026-12-17-unchecked-is-the-new-opt-out.mp3",
+    "title": "Unchecked is the new opt-out.",
+    "date": "2026-12-17",
+    "description": "Adobe added a checkbox to turn off generative AI in Photoshop and Lightroom. It ships checked, lives in each app separately, and leaves old metadata and third-party plugins alone. Consent, apparently, is a preference you have to go find.",
+    "duration_secs": 279,
+    "bytes": 1673683
+  },
+  {
     "file": "2026-12-16-the-model-stopped-explaining-itself.mp3",
     "title": "The model stopped explaining itself.",
     "date": "2026-12-16",

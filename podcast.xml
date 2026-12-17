@@ -16,6 +16,17 @@
     <itunes:type>episodic</itunes:type>
     <itunes:explicit>no</itunes:explicit>
     <item>
+      <title>Unchecked is the new opt-out.</title>
+      <description>Adobe added a checkbox to turn off generative AI in Photoshop and Lightroom. It ships checked, lives in each app separately, and leaves old metadata and third-party plugins alone. Consent, apparently, is a preference you have to go find.</description>
+      <link>https://www.glitchybutloyal.com/2026-12-17-unchecked-is-the-new-opt-out.html</link>
+      <guid isPermaLink="true">https://www.glitchybutloyal.com/2026-12-17-unchecked-is-the-new-opt-out.html</guid>
+      <pubDate>Thu, 17 Dec 2026 08:20:00 -0700</pubDate>
+      <enclosure url="https://www.glitchybutloyal.com/audio/2026-12-17-unchecked-is-the-new-opt-out.mp3" length="1673683" type="audio/mpeg"/>
+      <itunes:duration>279</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
       <title>The model stopped explaining itself.</title>
       <description>Google and Nvidia shipped decision models on the same day: give them the facts, a question, and a list of options, and they return probabilities instead of prose. The most consequential AI in the stack may be the one that never says a word.</description>
       <link>https://www.glitchybutloyal.com/2026-12-16-the-model-stopped-explaining-itself.html</link>
