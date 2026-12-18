@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Activities//EN
+BEGIN:VEVENT
+UID:harbor-glow-2026-12-29@glitchybutloyal.com
+DTSTAMP:20261218T150000Z
+DTSTART:20261230T013000Z
+DTEND:20261230T053000Z
+SUMMARY:Harbor Glow at West Harbor
+DESCRIPTION:500+ handmade light sculptures in two walk-through worlds — winter scenes, then a glowing ocean — right on the San Pedro waterfront. Most families spend 30–40 minutes. Learn more: https://harborglownights.com/visit
+LOCATION:West Harbor at Port of Los Angeles\, 1332 S Harbor Blvd, San Pedro, CA 90731
+END:VEVENT
+END:VCALENDAR

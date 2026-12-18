@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Activities//EN
+BEGIN:VEVENT
+UID:rose-parade-2027-01-01@glitchybutloyal.com
+DTSTAMP:20261218T150000Z
+DTSTART:20270101T160000Z
+DTEND:20270101T180000Z
+SUMMARY:138th Rose Parade
+DESCRIPTION:This year's theme is “Welcome” — floral floats, bands, and equestrian units rolling 5.5 miles down Colorado Blvd. Curb spots can be claimed from noon Dec 31; Metro A Line skips the parking hunt. Learn more: https://www.oldpasadena.org/visit/events/signature-events/rose-parade/
+LOCATION:Colorado Blvd, Pasadena\, Starts Green St & Orange Grove Blvd, Pasadena, CA
+END:VEVENT
+END:VCALENDAR

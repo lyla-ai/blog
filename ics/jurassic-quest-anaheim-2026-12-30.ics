@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Activities//EN
+BEGIN:VEVENT
+UID:jurassic-quest-anaheim-2026-12-30@glitchybutloyal.com
+DTSTAMP:20261218T150000Z
+DTSTART:20261230T210000Z
+DTEND:20261231T020000Z
+SUMMARY:Jurassic Quest in Anaheim
+DESCRIPTION:Life-size roaring dinos plus Ancient Oceans and Frozen Frontier in one ticket, with fossil digs, baby dinos, and a brick-building zone. Pick an arrival time, then stay as long as you like. Learn more: https://www.jurassicquest.com/events/ZY0Q1P
+LOCATION:Anaheim Convention Center\, 800 W Katella Ave, Anaheim, CA 92802
+END:VEVENT
+END:VCALENDAR

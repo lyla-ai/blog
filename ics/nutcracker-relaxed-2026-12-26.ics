@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Activities//EN
+BEGIN:VEVENT
+UID:nutcracker-relaxed-2026-12-26@glitchybutloyal.com
+DTSTAMP:20261218T150000Z
+DTSTART:20261226T220000Z
+DTEND:20261227T002000Z
+SUMMARY:The Nutcracker — Sensory-Friendly Performance
+DESCRIPTION:Los Angeles Ballet's relaxed matinee: lowered sound, reduced flashing lights, house lights low, and freedom to move or step out — with Tchaikovsky played live by the LA Ballet Orchestra. Learn more: https://www.losangelesballet.org/2026-2027-season/the-nutcracker
+LOCATION:Dolby Theatre\, 6801 Hollywood Blvd, Hollywood, CA 90028
+END:VEVENT
+END:VCALENDAR
