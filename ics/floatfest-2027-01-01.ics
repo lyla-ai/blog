@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Activities//EN
+BEGIN:VEVENT
+UID:floatfest-2027-01-01@glitchybutloyal.com
+DTSTAMP:20261219T150000Z
+DTSTART:20270101T213000Z
+DTEND:20270102T010000Z
+SUMMARY:Floatfest: A Rose Parade Showcase
+DESCRIPTION:Skip the dawn curb campout and walk within a few feet of the finished Rose Parade floats that afternoon — a two-mile showcase with food trucks. Last entry 4 PM; free park-and-ride shuttles with your ticket. Learn more: http://www.visitpasadena.com/events/annual-events/floatfest/
+LOCATION:Sierra Madre Blvd & Washington Blvd\, Pasadena, CA 91107
+END:VEVENT
+END:VCALENDAR

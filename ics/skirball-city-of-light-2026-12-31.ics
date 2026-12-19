@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Activities//EN
+BEGIN:VEVENT
+UID:skirball-city-of-light-2026-12-31@glitchybutloyal.com
+DTSTAMP:20261219T150000Z
+DTSTART:20261231T200000Z
+DTEND:20270101T010000Z
+SUMMARY:City of Light Lanterns at the Skirball
+DESCRIPTION:Make paper houses that become glowing lanterns in the Family Art Studio, then take yours home or add it to the communal city of light. A calm, art-forward New Year's Eve afternoon. Learn more: https://www.skirball.org/programs/family-art-studio
+LOCATION:Skirball Cultural Center\, 2701 N. Sepulveda Blvd, Los Angeles, CA 90049
+END:VEVENT
+END:VCALENDAR

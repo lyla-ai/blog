@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Activities//EN
+BEGIN:VEVENT
+UID:nature-studio-nat-2027-01-02@glitchybutloyal.com
+DTSTAMP:20261219T150000Z
+DTSTART:20270102T180000Z
+DTEND:20270102T220000Z
+SUMMARY:Nature Studio at The Nat
+DESCRIPTION:A nature-inspired maker space in Balboa Park, plus Washed Ashore — larger-than-life sea creatures sculpted from ocean debris — on view through February. Art and animals in one stop. Learn more: https://www.sdnhm.org/calendar/by-date?date=2027-01-02
+LOCATION:San Diego Natural History Museum\, 1788 El Prado, Balboa Park, San Diego, CA 92101
+END:VEVENT
+END:VCALENDAR

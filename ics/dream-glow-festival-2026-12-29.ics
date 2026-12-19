@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Activities//EN
+BEGIN:VEVENT
+UID:dream-glow-festival-2026-12-29@glitchybutloyal.com
+DTSTAMP:20261219T150000Z
+DTSTART:20261230T010000Z
+DTEND:20261230T050000Z
+SUMMARY:Dream Glow Festival in Irvine
+DESCRIPTION:More than 1,000 handcrafted light displays across three worlds — Sweet Dreams, Outer Space, and Christmas Fantasy — with live performances and free parking. About an hour to walk, stay till close. Learn more: https://www.dreamglowfestival.com/
+LOCATION:Wild Rivers Waterpark\, 10000 Great Park Blvd, Irvine, CA 92618
+END:VEVENT
+END:VCALENDAR

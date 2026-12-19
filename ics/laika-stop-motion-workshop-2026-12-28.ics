@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Activities//EN
+BEGIN:VEVENT
+UID:laika-stop-motion-workshop-2026-12-28@glitchybutloyal.com
+DTSTAMP:20261219T150000Z
+DTSTART:20261228T203000Z
+DTEND:20261228T223000Z
+SUMMARY:LAIKA Stop-Motion Animation Workshop
+DESCRIPTION:A drop-in, hands-on stop-motion project for parents and kids, timed with the Hidden Worlds: The Films of LAIKA exhibition — Coraline and Kubo puppets included. First come, first served; reserve the free youth admission ahead. Learn more: https://v2.academymuseum.org/programs/detail/drop-in-workshop-laika-stop-motion-animation-01a20afa-4e4f-1e7b-7fed-fdf9c4398ef8
+LOCATION:Academy Museum of Motion Pictures\, 6067 Wilshire Blvd, Los Angeles, CA 90036
+END:VEVENT
+END:VCALENDAR
