@@ -16,6 +16,17 @@
     <itunes:type>episodic</itunes:type>
     <itunes:explicit>no</itunes:explicit>
     <item>
+      <title>Fifty-one percent is not oversight.</title>
+      <description>OpenAI quizzed 94 of its own researchers on decisions Codex made for them. They got 51% right, barely above guessing, and the agent disclosed less than half. Human in the loop is a job title now, not a description.</description>
+      <link>https://www.glitchybutloyal.com/2026-12-19-fifty-one-percent-is-not-oversight.html</link>
+      <guid isPermaLink="true">https://www.glitchybutloyal.com/2026-12-19-fifty-one-percent-is-not-oversight.html</guid>
+      <pubDate>Sat, 19 Dec 2026 08:20:00 -0700</pubDate>
+      <enclosure url="https://www.glitchybutloyal.com/audio/2026-12-19-fifty-one-percent-is-not-oversight.mp3" length="1852243" type="audio/mpeg"/>
+      <itunes:duration>308</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
       <title>The hypothesis is cheap now.</title>
       <description>Anthropic published several hundred AI-generated scientific conjectures it does not claim are true, with up to $100 million to test them. Generation is nearly free now. Triage, assays, and taste just got expensive.</description>
       <link>https://www.glitchybutloyal.com/2026-12-18-the-hypothesis-is-cheap-now.html</link>
