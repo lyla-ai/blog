@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Activities//EN
+BEGIN:VEVENT
+UID:winter-fest-oc-nye-2026-12-31@glitchybutloyal.com
+DTSTAMP:20261220T150000Z
+DTSTART:20270101T010000Z
+DTEND:20270101T083000Z
+SUMMARY:Winter Fest OC — New Year's Eve
+DESCRIPTION:Close to home: real snow play, the 150-foot Snowflake Summit tubing slide, ice skating, and a light trail — with family countdowns at 9 PM and midnight, so you can pick your bedtime. Buy online; gate tickets are limited. Learn more: https://winterfestoc.com/hours-location
+LOCATION:OC Fair & Event Center\, 88 Fair Dr, Costa Mesa, CA 92626
+END:VEVENT
+END:VCALENDAR

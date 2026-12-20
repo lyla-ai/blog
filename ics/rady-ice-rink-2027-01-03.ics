@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Activities//EN
+BEGIN:VEVENT
+UID:rady-ice-rink-2027-01-03@glitchybutloyal.com
+DTSTAMP:20261220T150000Z
+DTSTART:20270103T180000Z
+DTEND:20270104T060000Z
+SUMMARY:Rady Children's Ice Rink — Final Day
+DESCRIPTION:Last chance for outdoor skating in Point Loma before the rink closes for the season, with proceeds supporting Rady Children's Thriving After Cancer Program. Sessions run 10–5, 5:30–7:30, and 8–10; weekends get crowded, so go early. Learn more: https://rchicerink.org/
+LOCATION:Arts District Liberty Station, Legacy Plaza\, Near 2875 Dewey Road, San Diego, CA 92106
+END:VEVENT
+END:VCALENDAR

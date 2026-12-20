@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Activities//EN
+BEGIN:VEVENT
+UID:autry-winter-drop-in-2026-12-29@glitchybutloyal.com
+DTSTAMP:20261220T150000Z
+DTSTART:20261229T180000Z
+DTEND:20261230T000000Z
+SUMMARY:Winter Drop-in Art at the Autry
+DESCRIPTION:Make a stained-glass-style design from cellophane, tissue paper, and markers to hang in a window — all ages, no registration, supplies provided. Free parking in Griffith Park, across from the Zoo. Learn more: https://theautry.org/events/family-activities/winter-drop-activities-0
+LOCATION:Autry Museum of the American West\, 4700 Western Heritage Way, Los Angeles, CA 90027
+END:VEVENT
+END:VCALENDAR

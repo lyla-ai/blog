@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Activities//EN
+BEGIN:VEVENT
+UID:tintin-3d-academy-2026-12-27@glitchybutloyal.com
+DTSTAMP:20261220T150000Z
+DTSTART:20261227T220000Z
+DTEND:20261228T000000Z
+SUMMARY:The Adventures of Tintin in 3D
+DESCRIPTION:Spielberg's only animated film, back on a big screen in Dolby 3D for the Academy Museum's 3D-cember series — Hergé's comic-book adventure with a John Williams score. A visual-art kid's kind of matinee. Learn more: https://www.academymuseum.org/programs/detail/the-adventures-of-tintin-in-3-d-01a19d99-6a60-40ec-1adc-55cf7e201a02
+LOCATION:Academy Museum of Motion Pictures, Ted Mann Theater\, 6067 Wilshire Blvd, Los Angeles, CA 90036
+END:VEVENT
+END:VCALENDAR

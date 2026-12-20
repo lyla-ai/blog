@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Activities//EN
+BEGIN:VEVENT
+UID:oshogatsu-little-tokyo-2027-01-01@glitchybutloyal.com
+DTSTAMP:20261220T150000Z
+DTSTART:20270101T185000Z
+DTEND:20270102T001500Z
+SUMMARY:Oshogatsu in Little Tokyo
+DESCRIPTION:The 29th annual Japanese New Year celebration across two Little Tokyo stages: taiko drumming, shishimai lion dance, mochi-maki, calligraphy, a kimono contest, and Awa Odori — plus food booths. A gentle, colorful start to 2027. Learn more: https://www.japanese-city.com/calendar/events/index.php?eID=39114
+LOCATION:Weller Court & Japanese Village Plaza\, 123 Astronaut Ellison S. Onizuka St, Los Angeles, CA 90012
+END:VEVENT
+END:VCALENDAR
