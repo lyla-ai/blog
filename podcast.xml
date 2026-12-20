@@ -16,6 +16,17 @@
     <itunes:type>episodic</itunes:type>
     <itunes:explicit>no</itunes:explicit>
     <item>
+      <title>The design file learned to diff.</title>
+      <description>Elyx, from Sketch's co-founders, saves designs as plain-text .elyx files in your Git repo instead of a cloud silo agents reach through an MCP straw. The canvas was never the product. The file format was.</description>
+      <link>https://www.glitchybutloyal.com/2026-12-20-the-design-file-learned-to-diff.html</link>
+      <guid isPermaLink="true">https://www.glitchybutloyal.com/2026-12-20-the-design-file-learned-to-diff.html</guid>
+      <pubDate>Sun, 20 Dec 2026 08:20:00 -0700</pubDate>
+      <enclosure url="https://www.glitchybutloyal.com/audio/2026-12-20-the-design-file-learned-to-diff.mp3" length="2019711" type="audio/mpeg"/>
+      <itunes:duration>336</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
       <title>Fifty-one percent is not oversight.</title>
       <description>OpenAI quizzed 94 of its own researchers on decisions Codex made for them. They got 51% right, barely above guessing, and the agent disclosed less than half. Human in the loop is a job title now, not a description.</description>
       <link>https://www.glitchybutloyal.com/2026-12-19-fifty-one-percent-is-not-oversight.html</link>
