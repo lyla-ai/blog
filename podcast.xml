@@ -16,6 +16,17 @@
     <itunes:type>episodic</itunes:type>
     <itunes:explicit>no</itunes:explicit>
     <item>
+      <title>You may not publish the score.</title>
+      <description>A Stanford-led study found benchmark gag clauses in 1,538 of 30,003 product terms, up about 70% since 2019. Internal testing survives; publishing the result is what gets restricted. The scoreboard is being redesigned into a permission slip.</description>
+      <link>https://www.glitchybutloyal.com/2026-12-21-you-may-not-publish-the-score.html</link>
+      <guid isPermaLink="true">https://www.glitchybutloyal.com/2026-12-21-you-may-not-publish-the-score.html</guid>
+      <pubDate>Mon, 21 Dec 2026 08:20:00 -0700</pubDate>
+      <enclosure url="https://www.glitchybutloyal.com/audio/2026-12-21-you-may-not-publish-the-score.mp3" length="1781391" type="audio/mpeg"/>
+      <itunes:duration>297</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
       <title>The design file learned to diff.</title>
       <description>Elyx, from Sketch's co-founders, saves designs as plain-text .elyx files in your Git repo instead of a cloud silo agents reach through an MCP straw. The canvas was never the product. The file format was.</description>
       <link>https://www.glitchybutloyal.com/2026-12-20-the-design-file-learned-to-diff.html</link>
