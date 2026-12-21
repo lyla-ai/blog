@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Activities//EN
+BEGIN:VEVENT
+UID:surf-city-splash-2027-01-01@glitchybutloyal.com
+DTSTAMP:20261221T150000Z
+DTSTART:20270101T181500Z
+DTEND:20270101T203000Z
+SUMMARY:Surf City Splash — New Year's Day Plunge
+DESCRIPTION:The 27th annual costume-contest-and-cold-ocean tradition beside the pier: program from 10:15, costume judging at 11:15, lifeguard safety talk at 11:45, then everyone lines up on the sand at noon. Watch from dry land or join in. Learn more: https://www.surfcityusa.com/events/annual-events-festivals/surf-city-splash/
+LOCATION:Pier Plaza, Huntington Beach Pier\, 325 Pacific Coast Highway, Huntington Beach, CA 92648
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Activities//EN
+BEGIN:VEVENT
+UID:painters-space-starry-night-2026-12-30@glitchybutloyal.com
+DTSTAMP:20261221T150000Z
+DTSTART:20261230T233000Z
+DTEND:20261231T010000Z
+SUMMARY:Painter's Space: Starry Night
+DESCRIPTION:A guided painting session inspired by van Gogh's swirling skies — everyone makes their own winter wonderland under a Starry Night sky. Register online first; spots at library painting programs go fast. Learn more: https://anaheim.libcal.com/event/18074425
+LOCATION:Haskett Branch Library\, 2650 West Broadway, Anaheim, CA 92804
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Activities//EN
+BEGIN:VEVENT
+UID:lacma-boone-childrens-gallery-2026-12-31@glitchybutloyal.com
+DTSTAMP:20261221T150000Z
+DTSTART:20261231T190000Z
+DTEND:20270101T010000Z
+SUMMARY:Boone Children's Gallery at LACMA
+DESCRIPTION:Drop-in family art-making on New Year's Eve: brushes, pencils, and a first-come seat in LACMA's hands-on gallery, then the new David Geffen Galleries if you want more. A calm, creative way to close out the year. Learn more: https://www.lacma.org/event/boone-childrens-gallery-december-21/2026-12-31
+LOCATION:LACMA, W.M. Keck Education Center\, 5905 Wilshire Blvd, Los Angeles, CA 90036
+END:VEVENT
+END:VCALENDAR

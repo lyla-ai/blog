@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Activities//EN
+BEGIN:VEVENT
+UID:estancia-girls-basketball-2026-12-29@glitchybutloyal.com
+DTSTAMP:20261221T150000Z
+DTSTART:20261229T170000Z
+DTEND:20261229T183000Z
+SUMMARY:Estancia Girls Basketball vs. Edison (Tournament)
+DESCRIPTION:Local girls hoops close to home: Estancia's varsity plays Edison of Huntington Beach in a holiday tournament game at Marina. No pro women's soccer in the window (offseason), so this is the week's live girls-sports pick — confirm the gate price and tip time before heading over. Learn more: https://www.cifsshome.org/widget/calendar?school_id=164&available_event_type_ids%5B0%5D=home&available_event_type_ids%5B1%5D=away&available_event_type_ids%5B2%5D=neutral&event_type_ids%5B0%5D=home&event_type_ids%5B1%5D=away&event_type_ids%5B2%5D=neutral&filters%5B0%5D=sport&filters%5B1%5D=level&filters%5B2%5D=game_type&filters%5B3%5D=opponent&filters%5B4%5D=facility&view=listYear&layout=side&hide_past_dates=1&page=2
+LOCATION:Marina High School Gym\, 15871 Springdale St, Huntington Beach, CA 92649
+END:VEVENT
+END:VCALENDAR

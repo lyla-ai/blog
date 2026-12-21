@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Activities//EN
+BEGIN:VEVENT
+UID:oc-card-show-2027-01-02@glitchybutloyal.com
+DTSTAMP:20261221T150000Z
+DTSTART:20270102T190000Z
+DTEND:20270103T010000Z
+SUMMARY:OC Card Show
+DESCRIPTION:Over 370 tables of sports cards, TCG, and collectibles right in Costa Mesa — buy, sell, or trade, or just hunt for soccer cards and comic-adjacent treasures. Saturday early access at 10 AM is $15. Learn more: https://ocfair.com/event/oc-card-show-january-2027
+LOCATION:OC Fair & Event Center, Costa Mesa Building\, 88 Fair Drive, Costa Mesa, CA 92626
+END:VEVENT
+END:VCALENDAR
