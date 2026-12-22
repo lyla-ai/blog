@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Activities//EN
+BEGIN:VEVENT
+UID:lacma-women-artists-tour-2027-01-03@glitchybutloyal.com
+DTSTAMP:20261222T150000Z
+DTSTART:20270103T190000Z
+DTEND:20270103T200000Z
+SUMMARY:Gallery Tour: Women Artists at LACMA
+DESCRIPTION:Learn more: https://www.lacma.org/event/gallery-tour-women-artists-david-geffen-galleries/2027-01-03
+LOCATION:LACMA, 5905 Wilshire Blvd, Los Angeles, CA 90036
+END:VEVENT
+END:VCALENDAR

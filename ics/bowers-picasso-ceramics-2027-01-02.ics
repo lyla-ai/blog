@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Activities//EN
+BEGIN:VEVENT
+UID:bowers-picasso-ceramics-2027-01-02@glitchybutloyal.com
+DTSTAMP:20261222T150000Z
+DTSTART:20270102T180000Z
+DTEND:20270103T000000Z
+SUMMARY:Picasso Ceramics at Bowers Museum
+DESCRIPTION:Learn more: https://bowers.org/index.php/picasso
+LOCATION:Bowers Museum, 2002 North Main Street, Santa Ana, CA 92706
+END:VEVENT
+END:VCALENDAR

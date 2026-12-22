@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Activities//EN
+BEGIN:VEVENT
+UID:ducks-flyers-2027-01-03@glitchybutloyal.com
+DTSTAMP:20261222T150000Z
+DTSTART:20270104T010000Z
+DTEND:20270104T040000Z
+SUMMARY:Anaheim Ducks vs. Philadelphia Flyers
+DESCRIPTION:Learn more: https://www.ticketmaster.com/Anaheim-Ducks-tickets/artist/805893
+LOCATION:Honda Center, 2695 E Katella Ave, Anaheim, CA 92806
+END:VEVENT
+END:VCALENDAR

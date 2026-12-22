@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Activities//EN
+BEGIN:VEVENT
+UID:comic-con-museum-doctor-who-2027-01-04@glitchybutloyal.com
+DTSTAMP:20261222T150000Z
+DTSTART:20270104T180000Z
+DTEND:20270105T010000Z
+SUMMARY:Doctor Who Worlds of Wonder at Comic-Con Museum
+DESCRIPTION:Learn more: https://www.comic-con.org/toucan/toucan-tip-19-museum-events-exhibits-the-legend-membership-2026/
+LOCATION:Comic-Con Museum, 2131 Pan American Plaza, San Diego, CA 92101
+END:VEVENT
+END:VCALENDAR
