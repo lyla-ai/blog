@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Activities//EN
+BEGIN:VEVENT
+UID:arte-museum-los-angeles-2027-01-04@glitchybutloyal.com
+DTSTAMP:20261223T150000Z
+DTSTART:20270104T180000Z
+DTEND:20270104T200000Z
+SUMMARY:ARTE Museum Los Angeles
+DESCRIPTION:ARTE Museum Los Angeles — Learn more: https://losangeles.artemuseum.com/tickets
+LOCATION:ARTE Museum Los Angeles, 395 Santa Monica Place, Space 303 (Level 3), Santa Monica, CA 90401
+END:VEVENT
+END:VCALENDAR

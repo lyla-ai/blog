@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Activities//EN
+BEGIN:VEVENT
+UID:skirball-inventing-america-2027-01-03@glitchybutloyal.com
+DTSTAMP:20261223T150000Z
+DTSTART:20270103T180000Z
+DTEND:20270104T010000Z
+SUMMARY:Inventing America: The Comic Book Revolution
+DESCRIPTION:Inventing America: The Comic Book Revolution — Learn more: https://www.skirball.org/museum/inventing-america-comic-book-revolution
+LOCATION:Skirball Cultural Center, 2701 N. Sepulveda Blvd., Los Angeles, CA 90049
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Activities//EN
+BEGIN:VEVENT
+UID:washed-ashore-nat-2027-01-02@glitchybutloyal.com
+DTSTAMP:20261223T150000Z
+DTSTART:20270102T180000Z
+DTEND:20270103T010000Z
+SUMMARY:Washed Ashore: Art to Save the Sea
+DESCRIPTION:Washed Ashore: Art to Save the Sea — Learn more: https://www.sdnhm.org/exhibitions/washed-ashore-art-to-save-the-sea
+LOCATION:San Diego Natural History Museum, 1788 El Prado, Balboa Park, San Diego, CA 92101
+END:VEVENT
+END:VCALENDAR
