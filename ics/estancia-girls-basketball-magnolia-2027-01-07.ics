@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Things//EN
+BEGIN:VEVENT
+UID:estancia-girls-basketball-magnolia-2027-01-07@glitchybutloyal.com
+DTSTAMP:20261224T150000Z
+DTSTART:20270108T010000Z
+DTEND:20270108T023000Z
+SUMMARY:Estancia Girls Basketball at Magnolia
+DESCRIPTION:Learn more: https://www.maxpreps.com/ca/costa-mesa/estancia-eagles/basketball/girls/schedule/
+LOCATION:Magnolia High School, 2450 W. Ball Rd., Anaheim, CA 92804
+END:VEVENT
+END:VCALENDAR

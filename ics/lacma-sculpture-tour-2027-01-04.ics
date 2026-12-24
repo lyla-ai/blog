@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Things//EN
+BEGIN:VEVENT
+UID:lacma-sculpture-tour-2027-01-04@glitchybutloyal.com
+DTSTAMP:20261224T150000Z
+DTSTART:20270104T210000Z
+DTEND:20270104T213000Z
+SUMMARY:In Focus Tour: Sculpture, Then and Now at LACMA
+DESCRIPTION:Learn more: https://www.lacma.org/event/focus-tour-sculpture-then-and-now/2027-01-04
+LOCATION:LACMA, 5905 Wilshire Blvd., Los Angeles, CA 90036
+END:VEVENT
+END:VCALENDAR

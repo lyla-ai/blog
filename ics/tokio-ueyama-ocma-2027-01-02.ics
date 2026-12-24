@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Things//EN
+BEGIN:VEVENT
+UID:tokio-ueyama-ocma-2027-01-02@glitchybutloyal.com
+DTSTAMP:20261224T150000Z
+DTSTART:20270102T190000Z
+DTEND:20270103T020000Z
+SUMMARY:Tokio Ueyama: The Hollows Between Mountains
+DESCRIPTION:Learn more: https://langson.uci.edu/exhibition/tokio-ueyama-the-hollows-between-mountains
+LOCATION:UC Irvine Langson Orange County Museum of Art, 3333 Avenue of the Arts, Costa Mesa, CA 92626
+END:VEVENT
+END:VCALENDAR

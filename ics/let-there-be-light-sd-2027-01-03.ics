@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Things//EN
+BEGIN:VEVENT
+UID:let-there-be-light-sd-2027-01-03@glitchybutloyal.com
+DTSTAMP:20261224T150000Z
+DTSTART:20270103T180000Z
+DTEND:20270104T010000Z
+SUMMARY:Let There Be Light: Winter Traditions From Around the World
+DESCRIPTION:Learn more: https://www.thefinestsd.org/events/ongoing/let-there-be-light-at-the-san-diego-history-center
+LOCATION:San Diego History Center, 1649 El Prado, Suite #3, San Diego, CA 92101
+END:VEVENT
+END:VCALENDAR

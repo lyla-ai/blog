@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Things//EN
+BEGIN:VEVENT
+UID:anime-los-angeles-2027-01-07@glitchybutloyal.com
+DTSTAMP:20261224T150000Z
+DTSTART:20270107T170000Z
+DTEND:20270108T030000Z
+SUMMARY:Anime Los Angeles 22 - Opening Day
+DESCRIPTION:Learn more: https://animelosangeles.org/registration/attendee-registration/
+LOCATION:Long Beach Convention Center, 300 E. Ocean Blvd., Long Beach, CA 90802
+END:VEVENT
+END:VCALENDAR
