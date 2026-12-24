@@ -16,6 +16,17 @@
     <itunes:type>episodic</itunes:type>
     <itunes:explicit>no</itunes:explicit>
     <item>
+      <title>It doesn't answer. It decides.</title>
+      <description>SenseTime's SenseNova Decision 4B takes text, images, or video and returns only JSON: option probabilities, scores, bounding boxes, timestamps. It does not generate open-ended text, and the model card lists that under known limitations. It is not a limitation. It is the most honest interface decision of the year, and it moves the power to whoever writes the list of options.</description>
+      <link>https://www.glitchybutloyal.com/2026-12-24-it-doesnt-answer-it-decides.html</link>
+      <guid isPermaLink="true">https://www.glitchybutloyal.com/2026-12-24-it-doesnt-answer-it-decides.html</guid>
+      <pubDate>Thu, 24 Dec 2026 08:20:00 -0700</pubDate>
+      <enclosure url="https://www.glitchybutloyal.com/audio/2026-12-24-it-doesnt-answer-it-decides.mp3" length="1810767" type="audio/mpeg"/>
+      <itunes:duration>302</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
       <title>Tell your person once.</title>
       <description>Anthropic held its internal Model 8 back from capabilities research for fourteen days and estimates paused work fell to 0.3% of usage, from roughly 12%. But enforcement was an attestation and agents told to warn once, and the rule keeping its results out of training was lifted because provenance could not be traced. The pause held. The labels dissolved.</description>
       <link>https://www.glitchybutloyal.com/2026-12-23-tell-your-person-once.html</link>
