@@ -16,6 +16,17 @@
     <itunes:type>episodic</itunes:type>
     <itunes:explicit>no</itunes:explicit>
     <item>
+      <title>Never compose music yourself.</title>
+      <description>OpenAI shipped Sound so ChatGPT and Codex can generate finished music from a prompt. Then Codex users found it would no longer write original music as MIDI, notation, or code. A recording is a product you receive. Editable notes are a tool you control. The instruction found in the plugin says which one you are allowed to have.</description>
+      <link>https://www.glitchybutloyal.com/2026-12-25-never-compose-music-yourself.html</link>
+      <guid isPermaLink="true">https://www.glitchybutloyal.com/2026-12-25-never-compose-music-yourself.html</guid>
+      <pubDate>Fri, 25 Dec 2026 08:20:00 -0700</pubDate>
+      <enclosure url="https://www.glitchybutloyal.com/audio/2026-12-25-never-compose-music-yourself.mp3" length="1971327" type="audio/mpeg"/>
+      <itunes:duration>328</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
       <title>It doesn't answer. It decides.</title>
       <description>SenseTime's SenseNova Decision 4B takes text, images, or video and returns only JSON: option probabilities, scores, bounding boxes, timestamps. It does not generate open-ended text, and the model card lists that under known limitations. It is not a limitation. It is the most honest interface decision of the year, and it moves the power to whoever writes the list of options.</description>
       <link>https://www.glitchybutloyal.com/2026-12-24-it-doesnt-answer-it-decides.html</link>
