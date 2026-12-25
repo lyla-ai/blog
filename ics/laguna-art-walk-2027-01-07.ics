@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Activities//EN
+BEGIN:VEVENT
+UID:laguna-art-walk-2027-01-07@glitchybutloyal.com
+DTSTAMP:20261225T150000Z
+DTSTART:20270108T020000Z
+DTEND:20270108T050000Z
+SUMMARY:First Thursdays Art Walk, Laguna Beach
+DESCRIPTION:More than 40 galleries stay open late for the first Art Walk of 2027, with free trolley routes between stops and complimentary Laguna Art Museum admission from 5 to 9 p.m. Learn more: https://www.visitlagunabeach.com/events/first-thursday-art-walk
+LOCATION:Galleries across Laguna Beach (hub: Laguna Art Museum)\, 307 Cliff Drive, Laguna Beach, CA 92651
+END:VEVENT
+END:VCALENDAR

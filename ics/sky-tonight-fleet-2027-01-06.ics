@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Activities//EN
+BEGIN:VEVENT
+UID:sky-tonight-fleet-2027-01-06@glitchybutloyal.com
+DTSTAMP:20261225T150000Z
+DTSTART:20270107T030000Z
+DTEND:20270107T040000Z
+SUMMARY:The Sky Tonight at the Fleet Science Center
+DESCRIPTION:The Fleet's live planetarium series with resident astronomer Lisa Will, touring what's actually overhead this season under the Giant Dome. Telescope viewing on the Prado before the show, weather permitting. Learn more: https://www.sandiego.org/events-festivals/the-sky-tonight/2dbc959ba2b211f1a7f2
+LOCATION:Fleet Science Center\, 1875 El Prado, Balboa Park, San Diego, CA 92101
+END:VEVENT
+END:VCALENDAR

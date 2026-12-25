@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Activities//EN
+BEGIN:VEVENT
+UID:hilbert-simpsons-2027-01-02@glitchybutloyal.com
+DTSTAMP:20261225T150000Z
+DTSTART:20270102T180000Z
+DTEND:20270103T010000Z
+SUMMARY:The Art of The Simpsons at the Hilbert Museum
+DESCRIPTION:Original hand-painted cels, production drawings, and hand-inked comic-book art from the first 12 seasons of The Simpsons - a rare look at how Springfield was drawn by hand. Free, and right across from the Orange train station. Learn more: https://hilbertmuseum.org/the-art-of-the-simpsons/
+LOCATION:Hilbert Museum of California Art\, 167 N. Atchison Street, Orange, CA 92866
+END:VEVENT
+END:VCALENDAR

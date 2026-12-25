@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Activities//EN
+BEGIN:VEVENT
+UID:nighttales-nhm-2027-01-03@glitchybutloyal.com
+DTSTAMP:20261225T150000Z
+DTSTART:20270104T020000Z
+DTEND:20270104T050000Z
+SUMMARY:NightTales at the Natural History Museum
+DESCRIPTION:NHM after dark: glowing installations and cinematic projections by artist Maggie West transform the Dueling Dinos, the Rotunda, and the Nature Gardens. Select halls only, so book a timed slot. Learn more: https://nhmlac.org/press/nighttales-new-indoor-outdoor-winter-lights-experience-illuminates-natural-history-museum
+LOCATION:Natural History Museum of Los Angeles County\, 900 Exposition Boulevard, Los Angeles, CA 90007
+END:VEVENT
+END:VCALENDAR

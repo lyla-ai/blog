@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Activities//EN
+BEGIN:VEVENT
+UID:felt-together-mingei-2027-01-08@glitchybutloyal.com
+DTSTAMP:20261225T150000Z
+DTSTART:20270109T010000Z
+DTEND:20270109T030000Z
+SUMMARY:Felt Together workshop at Mingei
+DESCRIPTION:A hands-on needle-felting workshop with fiber artist Sophie Ancel, inspired by the cozy needlework in Mingei's My Bed exhibition. Layer wool into a dreamy night-sky landscape to take home; no experience needed. Learn more: https://balboapark.org/events/page/5/
+LOCATION:Mingei International Museum\, 1439 El Prado, Balboa Park, San Diego, CA 92102
+END:VEVENT
+END:VCALENDAR
