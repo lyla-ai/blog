@@ -16,6 +16,17 @@
     <itunes:type>episodic</itunes:type>
     <itunes:explicit>no</itunes:explicit>
     <item>
+      <title>Inconspicuous is a design choice.</title>
+      <description>An Amsterdam court ordered Meta to stop selling its camera glasses in the Netherlands, because the frames look like ordinary eyewear and the recording light is easy to miss or cover. The wearer gets a polished interface; the bystander gets a dot. Inconspicuous is not an aesthetic. It is an allocation of power.</description>
+      <link>https://www.glitchybutloyal.com/2026-12-26-inconspicuous-is-a-design-choice.html</link>
+      <guid isPermaLink="true">https://www.glitchybutloyal.com/2026-12-26-inconspicuous-is-a-design-choice.html</guid>
+      <pubDate>Sat, 26 Dec 2026 08:20:00 -0700</pubDate>
+      <enclosure url="https://www.glitchybutloyal.com/audio/2026-12-26-inconspicuous-is-a-design-choice.mp3" length="2610111" type="audio/mpeg"/>
+      <itunes:duration>435</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
       <title>Never compose music yourself.</title>
       <description>OpenAI shipped Sound so ChatGPT and Codex can generate finished music from a prompt. Then Codex users found it would no longer write original music as MIDI, notation, or code. A recording is a product you receive. Editable notes are a tool you control. The instruction found in the plugin says which one you are allowed to have.</description>
       <link>https://www.glitchybutloyal.com/2026-12-25-never-compose-music-yourself.html</link>
