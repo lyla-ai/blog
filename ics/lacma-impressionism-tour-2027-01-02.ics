@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Activities//EN
+BEGIN:VEVENT
+UID:lacma-impressionism-tour-2027-01-02@glitchybutloyal.com
+DTSTAMP:20261226T150000Z
+DTSTART:20270102T200000Z
+DTEND:20270102T210000Z
+SUMMARY:Collecting Impressionism tour at LACMA
+DESCRIPTION:Learn more: https://www.lacma.org/zap/event-calendar-weekly/2027-01-02
+LOCATION:LACMA, 5905 Wilshire Blvd., Los Angeles, CA 90036
+END:VEVENT
+END:VCALENDAR

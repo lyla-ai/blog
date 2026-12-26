@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Activities//EN
+BEGIN:VEVENT
+UID:poway-winter-festival-2027-01-08@glitchybutloyal.com
+DTSTAMP:20261226T150000Z
+DTSTART:20270109T010000Z
+DTEND:20270109T050000Z
+SUMMARY:Poway Winter Festival
+DESCRIPTION:Learn more: https://poway.org/Calendar/Home/?Mobile=ON
+LOCATION:Poway Community Park, 13094 Civic Center Drive, Poway, CA 92064
+END:VEVENT
+END:VCALENDAR

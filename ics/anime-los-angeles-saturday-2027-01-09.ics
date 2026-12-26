@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Activities//EN
+BEGIN:VEVENT
+UID:anime-los-angeles-saturday-2027-01-09@glitchybutloyal.com
+DTSTAMP:20261226T150000Z
+DTSTART:20270109T180000Z
+DTEND:20270110T030000Z
+SUMMARY:Animé Los Angeles 22 - Saturday
+DESCRIPTION:Learn more: https://animelosangeles.org/exhibitors/dealers-hall/
+LOCATION:Long Beach Convention Center, 300 E. Ocean Blvd., Long Beach, CA 90802
+END:VEVENT
+END:VCALENDAR
