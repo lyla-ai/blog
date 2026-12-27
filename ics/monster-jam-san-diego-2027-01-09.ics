@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Activities//EN
+BEGIN:VEVENT
+UID:monster-jam-san-diego-2027-01-09@glitchybutloyal.com
+DTSTAMP:20261227T150000Z
+DTSTART:20270110T010000Z
+DTEND:20270110T033000Z
+SUMMARY:Monster Jam at Snapdragon Stadium
+DESCRIPTION:Twelve-thousand-pound trucks racing and freestyling under the lights, with Grave Digger, El Toro Loco, Megalodon and Sparkle Smash on the announced lineup. Everyone age 2 and up needs a ticket; bring ear protection. Learn more: https://www.monsterjam.com/en-us/events/san-diego-ca/jan-09-2027-jan-10-2027/
+LOCATION:Snapdragon Stadium\, 2101 Stadium Way, San Diego, CA 92108
+END:VEVENT
+END:VCALENDAR

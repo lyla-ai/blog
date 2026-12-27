@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Activities//EN
+BEGIN:VEVENT
+UID:sdma-family-art-adventures-2027-01-09@glitchybutloyal.com
+DTSTAMP:20261227T150000Z
+DTSTART:20270109T183000Z
+DTEND:20270109T193000Z
+SUMMARY:Family Art Adventures at the San Diego Museum of Art
+DESCRIPTION:A guided family tour for school-aged kids ages 5–12, followed by a hands-on art-making activity with all materials provided. RSVP is requested and includes museum admission. Learn more: https://www.sdmart.org/event/family-art-adventures/
+LOCATION:The San Diego Museum of Art, Balboa Park\, 1450 El Prado, San Diego, CA 92102
+END:VEVENT
+END:VCALENDAR
