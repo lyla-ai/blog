@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Activities//EN
+BEGIN:VEVENT
+UID:ducks-stars-2027-01-08@glitchybutloyal.com
+DTSTAMP:20261228T150000Z
+DTSTART:20270109T030000Z
+DTEND:20270109T053000Z
+SUMMARY:Anaheim Ducks vs. Dallas Stars
+DESCRIPTION:Friday-night hockey close to home as the Ducks host Dallas during their 10-game homestand. Puck drop is 7 p.m. PT per the NHL schedule; grab tickets early for the best family seating. Learn more: https://www.nhl.com/news/ducks-2026-27-season-schedule-announced
+LOCATION:Honda Center\, 2695 E Katella Ave, Anaheim, CA 92806
+END:VEVENT
+END:VCALENDAR

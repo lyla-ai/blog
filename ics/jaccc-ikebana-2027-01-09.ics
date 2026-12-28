@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Activities//EN
+BEGIN:VEVENT
+UID:jaccc-ikebana-2027-01-09@glitchybutloyal.com
+DTSTAMP:20261228T150000Z
+DTSTART:20270109T190000Z
+DTEND:20270110T000000Z
+SUMMARY:10th Annual Cultural Ikebana Exhibition
+DESCRIPTION:New Year flower arrangements from the Ikenobo, Sogetsu and Ohara schools, using pine, bamboo, plum blossom, chrysanthemum and camellia. Sunday adds an 11 a.m. Kagami Biraki opening ceremony with amazake on Isamu Noguchi Plaza. Learn more: https://jaccc.org/events/10th-annual-cultural-ikebana-exhibition/
+LOCATION:George J. Doizaki Gallery, JACCC, Little Tokyo\, 244 South San Pedro St., Lobby, Los Angeles, CA 90012
+END:VEVENT
+END:VCALENDAR

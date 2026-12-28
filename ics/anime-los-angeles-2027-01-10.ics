@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Activities//EN
+BEGIN:VEVENT
+UID:anime-los-angeles-2027-01-10@glitchybutloyal.com
+DTSTAMP:20261228T150000Z
+DTSTART:20270110T170000Z
+DTEND:20270110T230000Z
+SUMMARY:Animé Los Angeles 22 — final day
+DESCRIPTION:Closing day of the four-day anime, comics and fan-culture convention, with Artist Alley, panels, workshops and cosplay. Badges are required for ages 6 and up; single-day badges are sold and picked up only on the day they are valid. Learn more: https://www.animelosangeles.org/registration/attendee
+LOCATION:Long Beach Convention Center\, 300 E Ocean Blvd, Long Beach, CA 90802
+END:VEVENT
+END:VCALENDAR

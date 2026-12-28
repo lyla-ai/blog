@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Activities//EN
+BEGIN:VEVENT
+UID:mcasd-play-day-2027-01-10@glitchybutloyal.com
+DTSTAMP:20261228T150000Z
+DTSTART:20270110T190000Z
+DTEND:20270110T220000Z
+SUMMARY:Play Day at the Museum of Contemporary Art San Diego
+DESCRIPTION:Build interlocking paper sculptures inspired by Aaron Curry's Buzz LightSMEAR, with a kid-friendly tour at 11 a.m., storytime at 12:30 p.m., music and a book nook. No RSVP required. Learn more: https://mcasd.org/events/play-day-1-10
+LOCATION:Museum of Contemporary Art San Diego, La Jolla\, 700 Prospect St, La Jolla, CA 92037
+END:VEVENT
+END:VCALENDAR

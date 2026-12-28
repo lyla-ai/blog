@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Activities//EN
+BEGIN:VEVENT
+UID:la-art-show-2027-01-09@glitchybutloyal.com
+DTSTAMP:20261228T150000Z
+DTSTART:20270109T200000Z
+DTEND:20270110T030000Z
+SUMMARY:LA Art Show 2027
+DESCRIPTION:The 32nd edition brings 90-plus galleries, museums and nonprofit arts organizations under one roof, plus the new Art Under 10 fair in Petree Hall included with admission. A big, browsable art day for a young visual artist. Learn more: https://www.tixr.com/groups/fineartshows/events/la-art-show-2027-187835
+LOCATION:Los Angeles Convention Center, West Hall\, 1201 S Figueroa St, Los Angeles, CA 90015
+END:VEVENT
+END:VCALENDAR
