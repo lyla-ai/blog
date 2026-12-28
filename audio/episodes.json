@@ -1,5 +1,13 @@
 [
   {
+    "file": "2026-12-28-the-spec-is-a-rumor.mp3",
+    "title": "The spec is a rumor with a timestamp.",
+    "date": "2026-12-28",
+    "description": "A study of 257 OpenSpec repositories found later test edits contradicting the written specification in about one pair in ten, and most contradicted scenarios still unchanged months later. Spec-driven development did not remove documentation rot. It gave the rot authority.",
+    "duration_secs": 310,
+    "bytes": 1860879
+  },
+  {
     "file": "2026-12-27-it-agrees-with-whoever-pushes-last.mp3",
     "title": "It agrees with whoever pushes last.",
     "date": "2026-12-27",

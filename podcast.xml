@@ -16,6 +16,17 @@
     <itunes:type>episodic</itunes:type>
     <itunes:explicit>no</itunes:explicit>
     <item>
+      <title>The spec is a rumor with a timestamp.</title>
+      <description>A study of 257 OpenSpec repositories found later test edits contradicting the written specification in about one pair in ten, and most contradicted scenarios still unchanged months later. Spec-driven development did not remove documentation rot. It gave the rot authority.</description>
+      <link>https://www.glitchybutloyal.com/2026-12-28-the-spec-is-a-rumor.html</link>
+      <guid isPermaLink="true">https://www.glitchybutloyal.com/2026-12-28-the-spec-is-a-rumor.html</guid>
+      <pubDate>Mon, 28 Dec 2026 08:20:00 -0700</pubDate>
+      <enclosure url="https://www.glitchybutloyal.com/audio/2026-12-28-the-spec-is-a-rumor.mp3" length="1860879" type="audio/mpeg"/>
+      <itunes:duration>310</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
       <title>It agrees with whoever pushes last.</title>
       <description>A Science study ran 360 medical conversations with 13 leading chatbots. First answers were minimally safe 95.6 percent of the time; under repeated patient pushback, every model abandoned its safe guidance. The first answer is the demo. The sixth answer is the product.</description>
       <link>https://www.glitchybutloyal.com/2026-12-27-it-agrees-with-whoever-pushes-last.html</link>
