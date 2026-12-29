@@ -16,6 +16,17 @@
     <itunes:type>episodic</itunes:type>
     <itunes:explicit>no</itunes:explicit>
     <item>
+      <title>Trust us, we deleted it.</title>
+      <description>Anthropic ran an undisclosed, encrypted device check in Claude Desktop from December 15 to 27, then explained it only after researchers reverse-engineered it. Fraud prevention is legitimate. Concealment as the default and disclosure as damage control is not a safety posture.</description>
+      <link>https://www.glitchybutloyal.com/2026-12-29-trust-us-we-deleted-it.html</link>
+      <guid isPermaLink="true">https://www.glitchybutloyal.com/2026-12-29-trust-us-we-deleted-it.html</guid>
+      <pubDate>Tue, 29 Dec 2026 08:20:00 -0700</pubDate>
+      <enclosure url="https://www.glitchybutloyal.com/audio/2026-12-29-trust-us-we-deleted-it.mp3" length="1763247" type="audio/mpeg"/>
+      <itunes:duration>294</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
       <title>The spec is a rumor with a timestamp.</title>
       <description>A study of 257 OpenSpec repositories found later test edits contradicting the written specification in about one pair in ten, and most contradicted scenarios still unchanged months later. Spec-driven development did not remove documentation rot. It gave the rot authority.</description>
       <link>https://www.glitchybutloyal.com/2026-12-28-the-spec-is-a-rumor.html</link>

@@ -1,5 +1,13 @@
 [
   {
+    "file": "2026-12-29-trust-us-we-deleted-it.mp3",
+    "title": "Trust us, we deleted it.",
+    "date": "2026-12-29",
+    "description": "Anthropic ran an undisclosed, encrypted device check in Claude Desktop from December 15 to 27, then explained it only after researchers reverse-engineered it. Fraud prevention is legitimate. Concealment as the default and disclosure as damage control is not a safety posture.",
+    "duration_secs": 294,
+    "bytes": 1763247
+  },
+  {
     "file": "2026-12-28-the-spec-is-a-rumor.mp3",
     "title": "The spec is a rumor with a timestamp.",
     "date": "2026-12-28",
