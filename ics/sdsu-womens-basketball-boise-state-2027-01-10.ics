@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Activities//EN
+BEGIN:VEVENT
+UID:sdsu-womens-basketball-boise-state-2027-01-10@glitchybutloyal.com
+DTSTAMP:20261229T150000Z
+DTSTART:20270110T210000Z
+DTEND:20270110T230000Z
+SUMMARY:SDSU Women's Basketball vs. Boise State
+DESCRIPTION:A nationally televised Sunday home game for the Aztecs, who won the Mountain West regular-season title last year and have beaten Boise State by double digits in their last five home meetings. No pro women's soccer in this window, so this is the women's-sports anchor. Learn more: https://goaztecs.com/news/2026/10/15/aztecs-national-tv-schedule-released
+LOCATION:Viejas Arena at Aztec Bowl\, 5500 Canyon Crest Dr, San Diego, CA 92182
+END:VEVENT
+END:VCALENDAR

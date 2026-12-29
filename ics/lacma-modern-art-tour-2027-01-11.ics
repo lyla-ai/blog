@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Activities//EN
+BEGIN:VEVENT
+UID:lacma-modern-art-tour-2027-01-11@glitchybutloyal.com
+DTSTAMP:20261229T150000Z
+DTSTART:20270111T223000Z
+DTEND:20270111T233000Z
+SUMMARY:Modern Art Gallery Tour at LACMA
+DESCRIPTION:A 60-minute docent-led deep dive into LACMA's modern art collection. Pair it with the 1 p.m. sculpture tour or the 2 p.m. Mediterranean Sea galleries tour the same afternoon. Learn more: https://www.lacma.org/event-calendar-weekly/2027-01-05
+LOCATION:LACMA, BCAM Level 3\, 5905 Wilshire Blvd, Los Angeles, CA 90036
+END:VEVENT
+END:VCALENDAR

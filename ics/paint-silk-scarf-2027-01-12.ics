@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Activities//EN
+BEGIN:VEVENT
+UID:paint-silk-scarf-2027-01-12@glitchybutloyal.com
+DTSTAMP:20261229T150000Z
+DTSTART:20270112T180000Z
+DTEND:20270112T210000Z
+SUMMARY:Paint a Silk Scarf Workshop
+DESCRIPTION:Hands-on dye-on-silk class covering shibori, batik and silk painting; the finished scarf is steam-set for later pickup, so you leave with wearable art you made. Learn more: https://balboapark.org/event/paint-a-silk-scarf-workshop/2027-01-12/
+LOCATION:Spanish Village Art Center, Balboa Park\, 1770 Village Pl, San Diego, CA 92101
+END:VEVENT
+END:VCALENDAR
