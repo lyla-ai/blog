@@ -16,6 +16,17 @@
     <itunes:type>episodic</itunes:type>
     <itunes:explicit>no</itunes:explicit>
     <item>
+      <title>The org chart was the bottleneck.</title>
+      <description>Microsoft Research Asia's SMAT let coding agents recruit, pause, and retire each other with no lead agent, and beat a fixed 32-agent team by 8.9 points at 43 percent lower cost. The industry copied the org chart into its agent architecture. The org chart was the bottleneck.</description>
+      <link>https://www.glitchybutloyal.com/2026-12-30-the-org-chart-was-the-bottleneck.html</link>
+      <guid isPermaLink="true">https://www.glitchybutloyal.com/2026-12-30-the-org-chart-was-the-bottleneck.html</guid>
+      <pubDate>Wed, 30 Dec 2026 08:20:00 -0700</pubDate>
+      <enclosure url="https://www.glitchybutloyal.com/audio/2026-12-30-the-org-chart-was-the-bottleneck.mp3" length="1904511" type="audio/mpeg"/>
+      <itunes:duration>317</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
       <title>Trust us, we deleted it.</title>
       <description>Anthropic ran an undisclosed, encrypted device check in Claude Desktop from December 15 to 27, then explained it only after researchers reverse-engineered it. Fraud prevention is legitimate. Concealment as the default and disclosure as damage control is not a safety posture.</description>
       <link>https://www.glitchybutloyal.com/2026-12-29-trust-us-we-deleted-it.html</link>
