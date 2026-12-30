@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Activities//EN
+BEGIN:VEVENT
+UID:laguna-centennial-kickoff-2027-01-09@glitchybutloyal.com
+DTSTAMP:20261230T150000Z
+DTSTART:20270109T180000Z
+DTEND:20270109T184500Z
+SUMMARY:Laguna Beach Centennial Year Kickoff and Flag Raising
+DESCRIPTION:Laguna opens its 100th-birthday year in front of City Hall with a mayoral proclamation, the raising of the Centennial flag, and a fanfare from eight Laguna Community Concert Band trumpeters. The Saturday farmers market is just down Forest Avenue afterward, so make a morning of it. Learn more: https://www.visitlagunabeach.com/events/centennial-year-kickoff-and-flag-raising
+LOCATION:Laguna Beach City Hall\, 505 Forest Avenue, Laguna Beach, CA 92651
+END:VEVENT
+END:VCALENDAR

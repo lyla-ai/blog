@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Activities//EN
+BEGIN:VEVENT
+UID:hammer-mavis-pusey-listening-party-2027-01-13@glitchybutloyal.com
+DTSTAMP:20261230T150000Z
+DTSTART:20270114T020000Z
+DTEND:20270114T033000Z
+SUMMARY:After-Hours Tour: Mavis Pusey Listening Party at the Hammer
+DESCRIPTION:A gallery tour meets a live mixtape: writer Gary Dauphin walks Mavis Pusey: Mobile Images with recorded music inspired by her geometric paintings and prints. Free and unticketed, but capacity is limited — admission stickers at the Wilshire welcome desk from 5 p.m., first come, first served. Learn more: https://hammer.ucla.edu/programs-events/2027/after-hours-tour-mavis-pusey-listening-party-gary-dauphin
+LOCATION:Hammer Museum\, 10899 Wilshire Blvd., Los Angeles, CA 90024
+END:VEVENT
+END:VCALENDAR

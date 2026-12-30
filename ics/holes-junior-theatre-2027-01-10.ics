@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Activities//EN
+BEGIN:VEVENT
+UID:holes-junior-theatre-2027-01-10@glitchybutloyal.com
+DTSTAMP:20261230T150000Z
+DTSTART:20270110T220000Z
+DTEND:20270110T234500Z
+SUMMARY:Holes — San Diego Junior Theatre
+DESCRIPTION:Louis Sachar's beloved novel on stage: Stanley Yelnats, Camp Green Lake, and a curse to break, performed by Junior Theatre's young cast. All ages welcome (some mature themes); about 1 hour 45 minutes with intermission. Learn more: https://balboapark.org/event/holes/
+LOCATION:Casa del Prado Theatre, Balboa Park\, 1650 El Prado #208, San Diego, CA 92101
+END:VEVENT
+END:VCALENDAR

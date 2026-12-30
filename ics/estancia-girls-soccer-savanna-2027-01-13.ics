@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Activities//EN
+BEGIN:VEVENT
+UID:estancia-girls-soccer-savanna-2027-01-13@glitchybutloyal.com
+DTSTAMP:20261230T150000Z
+DTSTART:20270113T230000Z
+DTEND:20270114T010000Z
+SUMMARY:Estancia Girls Soccer at Savanna
+DESCRIPTION:The local soccer slot: Estancia's varsity girls travel to Anaheim for a league match at Savanna. An easy after-school trip to cheer on the Eagles — confirm any gate charge when you arrive. Learn more: https://www.si.com/high-school/stats/california/girls-soccer/games/6797091-estancia-vs-savanna
+LOCATION:Savanna High School\, 301 N. Gilbert Street, Anaheim, CA 92801
+END:VEVENT
+END:VCALENDAR
