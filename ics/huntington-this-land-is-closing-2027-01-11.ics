@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Activities//EN
+BEGIN:VEVENT
+UID:huntington-this-land-is-closing-2027-01-11@glitchybutloyal.com
+DTSTAMP:20261231T150000Z
+DTSTART:20270111T180000Z
+DTEND:20270112T010000Z
+SUMMARY:“This Land Is …” — Closing Day at The Huntington
+DESCRIPTION:The final day of The Huntington's big America-at-250 exhibition — rare Declaration printings, Woody Guthrie's guitar, and contemporary art about land and belonging, all inside a garden day trip. Monday is the cheaper admission day, and check-in closes at 4:15 p.m. Learn more: https://www.huntington.org/exhibitions/this-land-is
+LOCATION:The Huntington, 1151 Oxford Road, San Marino, CA 91108
+END:VEVENT
+END:VCALENDAR

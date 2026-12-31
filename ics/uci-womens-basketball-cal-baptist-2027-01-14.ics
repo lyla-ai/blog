@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Activities//EN
+BEGIN:VEVENT
+UID:uci-womens-basketball-cal-baptist-2027-01-14@glitchybutloyal.com
+DTSTAMP:20261231T150000Z
+DTSTART:20270115T020000Z
+DTEND:20270115T040000Z
+SUMMARY:UC Irvine Women's Basketball vs. California Baptist
+DESCRIPTION:The women's hoops slot, close to home: the Anteaters host California Baptist at the Bren on a Thursday night. No pro women's soccer is in season this week, so this is the local women's game to catch. Learn more: https://ucirvinesports.com/sports/womens-basketball/schedule/text
+LOCATION:Bren Events Center, UC Irvine, Mesa Rd. & West Peltason Dr., Irvine, CA 92697
+END:VEVENT
+END:VCALENDAR

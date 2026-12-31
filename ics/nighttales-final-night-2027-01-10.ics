@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Activities//EN
+BEGIN:VEVENT
+UID:nighttales-final-night-2027-01-10@glitchybutloyal.com
+DTSTAMP:20261231T150000Z
+DTSTART:20270111T020000Z
+DTEND:20270111T050000Z
+SUMMARY:NightTales — Final Night at the Natural History Museum
+DESCRIPTION:Last chance for NHM's first after-dark season: Maggie West's luminous specimen art, glowing dinosaurs, and garden pathways lit up for the night. Entry slots are 6, 6:45, and 7:30 p.m. — advance tickets recommended, and only select halls and gardens are open. Learn more: http://nhm.org/nighttales
+LOCATION:Natural History Museum of Los Angeles County, 900 Exposition Blvd., Los Angeles, CA 90007
+END:VEVENT
+END:VCALENDAR

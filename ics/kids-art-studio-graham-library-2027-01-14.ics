@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Activities//EN
+BEGIN:VEVENT
+UID:kids-art-studio-graham-library-2027-01-14@glitchybutloyal.com
+DTSTAMP:20261231T150000Z
+DTSTART:20270114T233000Z
+DTEND:20270115T003000Z
+SUMMARY:Kids Art Studio at Graham Library (Ages 8–12)
+DESCRIPTION:A hands-on canvas session for ages 8–12 with a parent or caregiver: learn about different art styles, then paint a masterpiece that will tour library locations in a 2027 Traveling Art Exhibit. A real exhibition credit for a young artist. Learn more: https://visit.lacountylibrary.org/event/18233283
+LOCATION:Graham Library, 1900 E Firestone Boulevard, Los Angeles, CA 90001
+END:VEVENT
+END:VCALENDAR

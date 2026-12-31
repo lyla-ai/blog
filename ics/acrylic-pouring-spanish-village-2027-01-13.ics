@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Activities//EN
+BEGIN:VEVENT
+UID:acrylic-pouring-spanish-village-2027-01-13@glitchybutloyal.com
+DTSTAMP:20261231T150000Z
+DTSTART:20270113T180000Z
+DTEND:20270113T210000Z
+SUMMARY:Acrylic Pouring Workshop at Spanish Village
+DESCRIPTION:A brush-free, beginner-friendly pour-painting session in Balboa Park's artist village — swirl color, tilt the canvas, and make a one-of-a-kind abstract piece. Note the wet canvas stays in the classroom a day to dry, so plan a return pickup. Learn more: https://balboapark.org/event/acrylic-pouring-workshop/2027-01-13/
+LOCATION:Spanish Village Art Center, Balboa Park, 1770 Village Pl, San Diego, CA 92101
+END:VEVENT
+END:VCALENDAR
