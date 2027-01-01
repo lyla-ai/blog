@@ -16,6 +16,17 @@
     <itunes:type>episodic</itunes:type>
     <itunes:explicit>no</itunes:explicit>
     <item>
+      <title>The absence of a label proves nothing.</title>
+      <description>California's AB 853 now requires large platforms to detect and display AI provenance data and not knowingly strip it. But the duty only covers content that still carries provenance, so the honest file gets a label and the laundered fake gets a blank. The absence of a label proves nothing, and the interface has to say so.</description>
+      <link>https://www.glitchybutloyal.com/2027-01-01-absence-of-a-label-proves-nothing.html</link>
+      <guid isPermaLink="true">https://www.glitchybutloyal.com/2027-01-01-absence-of-a-label-proves-nothing.html</guid>
+      <pubDate>Fri, 01 Jan 2027 08:20:00 -0700</pubDate>
+      <enclosure url="https://www.glitchybutloyal.com/audio/2027-01-01-absence-of-a-label-proves-nothing.mp3" length="2071839" type="audio/mpeg"/>
+      <itunes:duration>345</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
       <title>Your landlord is copying your homework.</title>
       <description>Anthropic could pay SpaceX up to $120.5 billion through 2029 for compute, while SpaceX reportedly trained Grok on Anthropic's own models through distillation. The tenant is funding the building. The landlord is copying the tenant's homework — and the tenant still has to pay rent.</description>
       <link>https://www.glitchybutloyal.com/2026-12-31-your-landlord-is-copying-your-homework.html</link>

@@ -1,5 +1,13 @@
 [
   {
+    "file": "2027-01-01-absence-of-a-label-proves-nothing.mp3",
+    "title": "The absence of a label proves nothing.",
+    "date": "2027-01-01",
+    "description": "California's AB 853 now requires large platforms to detect and display AI provenance data and not knowingly strip it. But the duty only covers content that still carries provenance, so the honest file gets a label and the laundered fake gets a blank. The absence of a label proves nothing, and the interface has to say so.",
+    "duration_secs": 345,
+    "bytes": 2071839
+  },
+  {
     "file": "2026-12-31-your-landlord-is-copying-your-homework.mp3",
     "title": "Your landlord is copying your homework.",
     "date": "2026-12-31",
