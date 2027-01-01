@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Activities//EN
+BEGIN:VEVENT
+UID:ducks-blues-2027-01-14@glitchybutloyal.com
+DTSTAMP:20270101T150000Z
+DTSTART:20270115T030000Z
+DTEND:20270115T060000Z
+SUMMARY:Anaheim Ducks vs. St. Louis Blues
+DESCRIPTION:A Thursday-night home game close to home — the cheapest Ducks date in this stretch on resale. Kids 2 and over need their own ticket. Learn more: https://www.ticketmaster.com/venue/73797
+LOCATION:Honda Center\, 2695 E. Katella Ave., Anaheim, CA 92806
+END:VEVENT
+END:VCALENDAR

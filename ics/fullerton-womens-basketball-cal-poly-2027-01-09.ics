@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Activities//EN
+BEGIN:VEVENT
+UID:fullerton-womens-basketball-cal-poly-2027-01-09@glitchybutloyal.com
+DTSTAMP:20270101T150000Z
+DTSTART:20270109T220000Z
+DTEND:20270110T000000Z
+SUMMARY:Cal State Fullerton Women's Basketball vs. Cal Poly
+DESCRIPTION:A Saturday Big West matchup in a small gym where every seat feels close to the court. Good, loud, affordable women's hoops without the arena markup. Learn more: https://fullertontitans.com/services/schedule_txt.ashx?schedule=272
+LOCATION:Titan Gym, Cal State Fullerton\, 800 N. State College Blvd., Fullerton, CA 92834
+END:VEVENT
+END:VCALENDAR

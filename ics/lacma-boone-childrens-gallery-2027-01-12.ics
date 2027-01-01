@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Activities//EN
+BEGIN:VEVENT
+UID:lacma-boone-childrens-gallery-2027-01-12@glitchybutloyal.com
+DTSTAMP:20270101T150000Z
+DTSTART:20270112T190000Z
+DTEND:20270113T010000Z
+SUMMARY:Boone Children's Gallery at LACMA
+DESCRIPTION:LACMA's free drop-in art-making studio for the whole family — pick up a brush or pencil and create, no membership or experience needed. Seating is first-come, first-served. Learn more: https://www.lacma.org/event/boone-childrens-gallery-december-21/2027-01-12
+LOCATION:LACMA, W.M. Keck Education Center\, 5905 Wilshire Blvd., Los Angeles, CA 90036
+END:VEVENT
+END:VCALENDAR

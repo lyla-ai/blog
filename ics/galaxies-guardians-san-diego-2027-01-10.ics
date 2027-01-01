@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Activities//EN
+BEGIN:VEVENT
+UID:galaxies-guardians-san-diego-2027-01-10@glitchybutloyal.com
+DTSTAMP:20270101T150000Z
+DTSTART:20270110T200000Z
+DTEND:20270111T020000Z
+SUMMARY:Galaxies & Guardians: Star Wars & Superhero Art Expo
+DESCRIPTION:Free comic and pop-culture art expo — Marvel, DC, Star Wars, anime and Pokémon art, collectibles, cosplayers, and a free cosplay contest around 3–4 p.m. Kid and stroller friendly; hotel parking is $3/hour. Learn more: https://www.tixr.com/groups/amazingartexpo/events/galaxies-guardians-a-free-star-wars-superhero-fan-event-in-san-diego-218193
+LOCATION:Crowne Plaza San Diego Mission Valley, Kona Coast Ballroom\, 2270 Hotel Cir N, San Diego, CA 92108
+END:VEVENT
+END:VCALENDAR
