@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Activities//EN
+BEGIN:VEVENT
+UID:anime-impulse-los-angeles-2027-01-16@glitchybutloyal.com
+DTSTAMP:20270102T150000Z
+DTSTART:20270116T180000Z
+DTEND:20270117T030000Z
+SUMMARY:ANIME Impulse Los Angeles 2027
+DESCRIPTION:Learn more: https://animeimpulse.com/press-kit
+LOCATION:Fairplex Event Center, 2118 N. White Ave, Pomona, CA 91768
+END:VEVENT
+END:VCALENDAR

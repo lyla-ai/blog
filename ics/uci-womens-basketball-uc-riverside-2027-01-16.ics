@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Activities//EN
+BEGIN:VEVENT
+UID:uci-womens-basketball-uc-riverside-2027-01-16@glitchybutloyal.com
+DTSTAMP:20270102T150000Z
+DTSTART:20270116T220000Z
+DTEND:20270117T000000Z
+SUMMARY:UC Irvine Women's Basketball vs. UC Riverside
+DESCRIPTION:Learn more: https://ucirvinesports.com/sports/womens-basketball/schedule/text
+LOCATION:Bren Events Center, 100 Bren Events Center, Irvine, CA 92697
+END:VEVENT
+END:VCALENDAR

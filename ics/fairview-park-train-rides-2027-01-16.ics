@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Activities//EN
+BEGIN:VEVENT
+UID:fairview-park-train-rides-2027-01-16@glitchybutloyal.com
+DTSTAMP:20270102T150000Z
+DTSTART:20270116T180000Z
+DTEND:20270116T233000Z
+SUMMARY:Free Train Rides at Fairview Park (Orange County Model Engineers)
+DESCRIPTION:Learn more: https://ocmetrains.org/2022/07/complimentary-public-train-rides/
+LOCATION:Goathill Junction Railroad, Fairview Park, 2480 Placentia Ave, Costa Mesa, CA
+END:VEVENT
+END:VCALENDAR

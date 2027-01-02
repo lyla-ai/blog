@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Activities//EN
+BEGIN:VEVENT
+UID:hammer-art-lab-2027-01-16@glitchybutloyal.com
+DTSTAMP:20270102T150000Z
+DTSTART:20270116T210000Z
+DTEND:20270117T000000Z
+SUMMARY:Art Lab at the Hammer Museum
+DESCRIPTION:Learn more: https://hammer.ucla.edu/programs-events/2027/art-lab
+LOCATION:Hammer Museum, 10899 Wilshire Blvd, Los Angeles, CA 90024
+END:VEVENT
+END:VCALENDAR

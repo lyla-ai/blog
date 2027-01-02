@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Activities//EN
+BEGIN:VEVENT
+UID:lake-forest-snowfest-2027-01-16@glitchybutloyal.com
+DTSTAMP:20270102T150000Z
+DTSTART:20270116T183000Z
+DTEND:20270116T224500Z
+SUMMARY:Lake Forest Snowfest
+DESCRIPTION:Learn more: https://cms2.revize.com/revize/lakeforest/business_detail_T5_R121.php
+LOCATION:Pittsford Park, 21701 Pittsford Dr, Lake Forest, CA 92630
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lyla//Family Activities//EN
+BEGIN:VEVENT
+UID:jurassic-quest-del-mar-2027-01-15@glitchybutloyal.com
+DTSTAMP:20270102T150000Z
+DTSTART:20270115T210000Z
+DTEND:20270116T020000Z
+SUMMARY:Jurassic Quest at Del Mar Fairgrounds
+DESCRIPTION:Learn more: https://www.sandiegoreader.com/events/2027/jan/15/jurassic-quest-san-diego-ca-2027-ja/?et=370106
+LOCATION:Del Mar Fairgrounds (Bing Crosby Hall & O'Brien Hall), 2260 Jimmy Durante Blvd, Del Mar, CA 92014
+END:VEVENT
+END:VCALENDAR
